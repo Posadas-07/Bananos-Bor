@@ -4517,7 +4517,6 @@ case 'personalidad': {
   break;
 }
         
-case 'tagall':
 case 'invocar':
 case 'todos': {
   try {
@@ -4551,8 +4550,8 @@ case 'todos': {
     const args = messageText.trim().split(" ").slice(1);
     const extraMsg = args.join(" ");
 
-    let finalMsg = `╔『 🔊 INVOCACIÓN MASIVA 』╗\n`;
-    finalMsg += `╟🔹 *BANANONS-BOT*\n`;
+    let finalMsg = `╔『 🔊 MENCIÓN MASIVA 』╗\n`;
+    finalMsg += `╟🔹 *BANANOS-BOT*\n`;
     finalMsg += `╟👤 *Invocado por:* @${sender}\n`;
     if (extraMsg.trim().length > 0) {
       finalMsg += `╟💬 *Mensaje:* ${extraMsg}\n`;
@@ -4563,9 +4562,14 @@ case 'todos': {
 
     const mentionIds = participants.map(p => p.id);
 
+    // URL del GIF en formato MP4 (puedes cambiarlo)
+    const gifUrl = "https://cdn.russellxz.click/6f69c55f.mp4";
+
     await sock.sendMessage(chatId, {
-      image: { url: "https://cdn.russellxz.click/9b10fab1.jpeg" },
+      video: { url: gifUrl },
       caption: finalMsg,
+      gifPlayback: true,
+      mimetype: 'video/mp4',
       mentions: mentionIds
     }, { quoted: msg });
 
@@ -4576,7 +4580,7 @@ case 'todos': {
     }, { quoted: msg });
   }
   break;
-}
+  }
         
 case 'antiarabe': {
   try {
