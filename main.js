@@ -271,7 +271,7 @@ case "menuaudio": {
     const guarData = JSON.parse(fs.readFileSync("./guar.json", "utf-8"));
     let claves = Object.keys(guarData);
 
-    let listaMensaje = `🎧 𓆩 𝐌𝐄𝐍𝐔́ 𝐌𝐔𝐋𝐓𝐈𝐌𝐄𝐃𝐈𝐀 — 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 𓆪
+    let listaMensaje = `🎧 𓆩 *MENU AUDIO BANANONS-BOT* 𓆪
 
 🔑 *Palabras clave almacenadas:*  
 ✦ Usa el comando: *${global.prefix}g palabra_clave*  
@@ -283,7 +283,7 @@ case "menuaudio": {
       listaMensaje += "🚫 *No hay ninguna palabra clave guardada.*\n";
     } else {
       claves.forEach((clave, index) => {
-        listaMensaje += `➤ ${index + 1}. ${clave}\n`;
+        listaMensaje += `➽ ${index + 1}. ${clave}\n`;
       });
     }
 
@@ -295,13 +295,12 @@ case "menuaudio": {
 📤 ${global.prefix}g — Recuperar archivo  
 🗑️ ${global.prefix}kill — Eliminar archivo
 
-🚀 *Cortana 2.0 Bot está en constante expansión.*
-👨‍💻 *Desarrollado por Russell XZ*`;
+> *Powered b'y Bananons Bot* `;
 
     await sock.sendMessage2(
       msg.key.remoteJid,
       {
-        image: { url: "https://cdn.russellxz.click/49d2cb0a.jpeg" },
+        image: { url: "https://cdn.russellxz.click/cf784859.jpeg" },
         caption: listaMensaje
       },
       msg
@@ -579,7 +578,7 @@ case 'tovideo': {
     await sock.sendMessage(msg.key.remoteJid, {
       video: fs.readFileSync(outputPath),
       mimetype: 'video/mp4',
-      caption: '✅ Sticker convertido a video.\n\n© cortana 2.0 bot'
+      caption: '✅ Sticker convertido a video.\n\n> © bananons-bot'
     }, { quoted: msg });
 
     fs.unlinkSync(inputPath);
@@ -823,7 +822,7 @@ case 'whatmusic': {
         const channel = video.author.name || 'Desconocido';
 
         const banner = `
-╭〔 💿 𝗖𝗢𝗥𝗧𝗔𝗡𝗔 2.0 𝗕𝗢𝗧 〕╮
+╭〔 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧 〕╮
 
 🎧 𝙈𝙪𝙨𝙞𝙘 𝘿𝙚𝙩𝙚𝙘𝙩𝙚𝙙 🎶
 
@@ -966,7 +965,7 @@ case 'whatmusic6': {
         if (!video) throw new Error("No se encontró la canción en YouTube");
 
         const banner = `
-╭〔 💿 𝗖𝗢𝗥𝗧𝗔𝗡𝗔 2.0 𝗕𝗢𝗧 〕╮
+╭〔 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧 〕╮
 
 🎧 𝙈𝙪𝙨𝙞𝙘 𝘿𝙚𝙩𝙚𝙘𝙩𝙚𝙙 🎶
 
@@ -1099,7 +1098,7 @@ case 'ff2': {
             mimetype: 'audio/mpeg',
             fileName: `audio_reparado.mp3`,
             ptt: audioMsg?.ptt || false,
-            caption: `✅ *Audio reparado exitosamente*\n⏱️ *Tiempo de reparación:* ${endTime}s\n\n© Azura Ultra 2.0`
+            caption: `✅ *Audio reparado exitosamente*\n⏱️ *Tiempo de reparación:* ${endTime}s\n\n© bananons-bot`
         }, { quoted: msg });
 
         fs.unlinkSync(inputPath);
@@ -1338,7 +1337,7 @@ case 'linia': {
             video: fs.readFileSync(finalPath),
             mimetype: 'video/mp4',
             fileName: `video_optimo.mp4`,
-            caption: `✅ *Video optimizado para WhatsApp*\n⏱️ *Conversión:* ${endTime}s\n\n© Azura Ultra 2.0`
+            caption: `✅ *Video optimizado para WhatsApp*\n⏱️ *Conversión:* ${endTime}s\n\n© Bananons-bot`
         }, { quoted: msg });
 
         fs.unlinkSync(rawPath);
@@ -1489,7 +1488,7 @@ case 'ytmp4': {
         }
 
         const caption = `
-╔✪〘 𝗖𝗢𝗥𝗧𝗔𝗡𝗔 2.0 𝗕𝗢𝗧 〙✪╗
+╔✪〘 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧 〙✪╗
 
 🎶 𝑰𝒏𝒇𝒐 𝒅𝒆𝒍 𝑽𝒊́𝒅𝒆𝒐:
 
@@ -1506,7 +1505,7 @@ case 'ytmp4': {
 
 ⚠️ 𝙎𝙞 𝙣𝙤 𝙨𝙚 𝙧𝙚𝙥𝙧𝙤𝙙𝙪𝙘𝙚, 𝙪𝙨𝙖 _${global.prefix}ff_
 
-🔧 𝑷𝒓𝒐𝒄𝒆𝒔𝒂𝒅𝒐 𝒑𝒐𝒓 𝑪𝑶𝑹𝑻𝑨𝑵𝑨 𝟐.𝟎 𝑩𝑶𝑻
+🔧 𝗣𝗿𝗼𝗰𝗲𝘀𝗮𝗱𝗼 𝗽𝗼𝗿 𝗯𝗮𝗻𝗮𝗻𝗼𝗻𝘀-𝗯𝗼𝘁
 `;
 
         await sock.sendMessage(msg.key.remoteJid, {
@@ -1695,7 +1694,7 @@ case 'ytmp3': {
 ⚙️ *Aguarda un momento mientras finalizamos la descarga.*
 
 ╭─────⟡
-│ 🤖 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 𝐁𝐎𝐓
+│ 🤖 𝗕𝗮𝗻𝗮𝗻𝗼𝗻𝘀-𝗯𝗼𝘁
 ╰─────⟡`
     }, { quoted: msg });
 
@@ -1780,7 +1779,7 @@ case 'play3': {
 ⧁ 𝙋𝙊𝙋𝙐𝙇𝘼𝙍𝙄𝘿𝘼𝘿: ${result.popularity}
 ⧁ 𝙀𝙉𝙇𝘼𝘾𝙀: ${url}
 
-🎶 *Azura Ultra  esta enviando tu música...*`.trim();
+🎶 *bananons-bot  esta enviando tu música...*`.trim();
 
         await sock.sendMessage(msg.key.remoteJid, {
             image: { url: img },
@@ -1914,7 +1913,7 @@ case 'play5': {
 
         const infoMessage = `
 ╔══════════════════╗
-║  ✦ 𝘼𝙕𝙐𝙍𝘼 𝙐𝙇𝙏𝙍𝘼 BOT 2.0 ✦   
+║  ✦ 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧 ✦   
 ╚══════════════════╝
 
 📀 *𝙄𝙣𝙛𝙤 𝙙𝙚𝙡 𝙫𝙞𝙙𝙚𝙤:*  
@@ -1926,18 +1925,7 @@ case 'play5': {
 └ 🔗 *Enlace:* ${url}
 ╰───────────────╯
 
-📥 *Opciones de Descarga:*  
-┣ 🎵 *Audio:* _${global.prefix}play5 ${text}_  
-┣ 🎵 *Audio de spotify:* _${global.prefix}play3 ${text}_
-┣ 🎥 *video:* _${global.prefix}play6 ${text}_  
-┗ 🎥 *Video:* _${global.prefix}play4 ${text}_
-
-⏳ *Espera un momento...*  
-⚙️ *Azura Ultra 2.0 está procesando tu música...*
-
-═════════════════════  
-     𖥔 𝗔𝘇𝘂𝗋𝗮 𝗨𝗹𝘁𝗋𝗮 2.0 BOT 𖥔
-═════════════════════`;
+⏳ *Espera un momento...*`;
 
         await sock.sendMessage(msg.key.remoteJid, {
             image: { url: thumbnail },
@@ -2093,7 +2081,7 @@ case 'play6': {
 
         const infoMessage = `
 ╔══════════════════╗
-║✦ 𝘼𝙕𝙐𝙍𝘼 𝙐𝙇𝙏𝙍𝘼 2.0 BOT  ✦   
+║ ✦ 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧 ✦   
 ╚══════════════════╝
 
 📀 *𝙄𝙣𝙛𝙤 𝙙𝙚𝙡 𝙫𝙞𝙙𝙚𝙤:*  
@@ -2103,20 +2091,7 @@ case 'play6': {
 ├ 👁️ *Vistas:* ${views.toLocaleString()}
 ├ 👤 *Autor:* ${author.name}
 └ 🔗 *Enlace:* ${url}
-╰───────────────╯
-
-📥 *Opciones de Descarga:*  
-┣ 🎵 *Audio:* _${global.prefix}play ${text}_  
-┣ 🎵 *Audio de spotify:* _${global.prefix}play3 ${text}_
-┣ 🎥 *video:* _${global.prefix}play2 ${text}_
-┗ 🎥 *Video:* _${global.prefix}play6 ${text}_
-
-⏳ *Espera un momento...*  
-⚙️ *Azura Ultra 2.0 está procesando tu video...*
-
-═════════════════════  
-     𖥔 𝗔𝘇𝘂𝗋𝗮 𝗨𝗹𝘁𝗋𝗮 2.0 BOT𖥔
-═════════════════════`;
+╰───────────────╯`;
 
         await sock.sendMessage(msg.key.remoteJid, {
             image: { url: thumbnail },
@@ -2167,7 +2142,7 @@ case 'play6': {
 
 Disfrútelo y continúe explorando el mundo digital.
 
-© Azura Ultra 2.0 Bot`;
+© 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧`;
 
         await sock.sendMessage(msg.key.remoteJid, {
             video: fs.readFileSync(finalPath),
@@ -2294,7 +2269,7 @@ case 'play1': {
             contextInfo: {
                 externalAdReply: {
                     title: title,
-                    body: "αʑυrα υℓτrα 2.0 вστ",
+                    body: "𝗯𝗮𝗻𝗮𝗻𝗼𝗻𝘀-𝗯𝗼𝘁",
                     mediaType: 1,
                     previewType: "PHOTO",
                     thumbnailUrl: thumbnail,
@@ -2381,7 +2356,7 @@ case 'robar': {
     // Verificar que el ladrón esté registrado
     if (!rpgData.usuarios[userId]) {
       return sock.sendMessage(msg.key.remoteJid, {
-        text: `❌ *No tienes una cuenta registrada en el gremio Azura Ultra.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.`
+        text: `❌ *No tienes una cuenta registrada en el gremio bananons-bot.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.`
       }, { quoted: msg });
     }
 
@@ -2714,8 +2689,8 @@ case 'gremio': {
 
         // Encabezado del mensaje con el total al principio
         let listaMiembros = 
-`╔══════════════════╗  
-║ 🏰 *Gremio Cortana 2.0* 🏰 ║  
+`╔═════════════════╗  
+║ 🏰 *BANANONS-BOT* 🏰 ║  
 ╚══════════════════╝  
 
 📋 *Total de miembros registrados:* ${miembros.length}\n`;
@@ -2793,7 +2768,7 @@ case 'infogrupo': {
 
     if (!text) {
         return sock.sendMessage(msg.key.remoteJid, {
-            text: `⚠️ *Uso incorrecto.*\n\n📌 *Ejemplo:* *${global.prefix}tiktokstalk russellxzpty*`
+            text: `⚠️ *Uso incorrecto.*\n\n📌 *Ejemplo:* *${global.prefix}tiktokstalk bananons-bot*`
         }, { quoted: msg });
     }
 
@@ -2829,7 +2804,7 @@ case 'infogrupo': {
                         `❤️ *Me gusta totales:* ${userInfo.meGustaTotales}\n` +
                         `🎥 *Videos totales:* ${userInfo.videosTotales}\n` +
                         `🤝 *Amigos totales:* ${userInfo.amigosTotales}\n\n` +
-                        `✨ *Información obtenida por Azura Ultra 2.0 Bot*`;
+                        `✨ *Información obtenida por Bananons-bot*`;
 
         await sock.sendMessage(msg.key.remoteJid, {
             image: { url: userInfo.avatar },
@@ -3400,7 +3375,7 @@ case 'allmenu': {
     let totalComandos = commands.length;
 
     // Menú visual estilizado
-    let commandList = `📚 𓆩 𝐌𝐄𝐍𝐔́ 𝐂𝐎𝐌𝐏𝐋𝐄𝐓𝐎 - 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 𝐁𝐎𝐓 𓆪
+    let commandList = `📚 𓆩 *MENU COMPLETO BANANONS-BOT* 𓆪
 
 🔹 *Total de comandos:* ${totalComandos}
 🔹 *Prefijo actual:* 『${global.prefix}』
@@ -3415,13 +3390,12 @@ case 'allmenu': {
     commandList += `
 
 ━━━━━━━━━━━━━━━━━━━
-👨‍💻 *Desarrollado por:* Russell XZ
-🤖 *Cortana 2.0 — Asistente Avanzado*`;
+> BANANONS-BOT`;
 
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/3d1075fc.jpeg" },
+        image: { url: "https://cdn.russellxz.click/7862815f.jpeg" },
         caption: commandList
       },
       msg
@@ -3444,9 +3418,8 @@ case 'menuowner': {
     });
 
     const chatId = msg.key.remoteJid;
-    const captionText = `👑 CORTANA 2.0 — PANEL DEL CREADOR
-
-🧠 Comandos exclusivos del propietario:
+    const captionText = ` 𝗠𝗘𝗡𝗨 𝗢𝗪𝗡𝗘𝗥 
+Comandos para el propietario/a:
 
 • ${global.prefix}bc
 • ${global.prefix}rest
@@ -3457,14 +3430,14 @@ case 'menuowner': {
 • ${global.prefix}deltmp
 • ${global.prefix}modoprivado on/off
 
-🎨 Personaliza tu bot:
+𝗣𝗘𝗥𝗦𝗢𝗡𝗔𝗟𝗜𝗭𝗔 𝗧𝗨 𝗕𝗢𝗧 :
 
 • ${global.prefix}botname
 • ${global.prefix}botfoto
 • ${global.prefix}setprefix
 • ${global.prefix}git
 
-🧬 Consola técnica:
+𝗖𝗢𝗡𝗦𝗢𝗟𝗔 𝗧𝗘́𝗖𝗡𝗜𝗖𝗔:
 
 • ${global.prefix}re
 • ${global.prefix}unre
@@ -3472,7 +3445,7 @@ case 'menuowner': {
 • ${global.prefix}apagar
 • ${global.prefix}prender
 
-🎮 Contenido editable:
+𝗖𝗢𝗡𝗧𝗘𝗡𝗜𝗗𝗢 𝗘𝗗𝗜𝗧𝗔𝗕𝗟𝗘:
 
 • ${global.prefix}addper
 • ${global.prefix}addmascota
@@ -3481,13 +3454,12 @@ case 'menuowner': {
 • ${global.prefix}addlista
 • ${global.prefix}deletelista
 
-🔐 Solo para administradores autorizados.
-👨‍💻 Dev: Russell XZ`;
+Uso solo para personal autorizado`;
 
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/799e0033.jpeg" },
+        image: { url: "https://cdn.russellxz.click/7862815f.jpeg" },
         caption: captionText
       },
       msg
@@ -3511,7 +3483,7 @@ case 'menurpg': {
     });
 
     const chatId = msg.key.remoteJid;
-    const menuText = `🎮 𓆩 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 𝐁𝐎𝐓 — 𝐌𝐄𝐍𝐔́ 𝐑𝐏𝐆 𓆪
+    const menuText = `🎮 𓆩 𝗠𝗘𝗡𝗨 𝗥𝗣𝗚 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧 𓆪
 
 🌟 *Explora un mundo de aventuras*  
 📍 *Regístrate:* ${global.prefix}rpg <nombre> <edad>  
@@ -3557,13 +3529,12 @@ case 'menurpg': {
 🐶 ${global.prefix}topmascotas  
 🏅 ${global.prefix}topper
 
-🧙 *Desarrollado por:* Russell XZ  
-🧭 *Sistema de aventura activo en Cortana 2.0 Bot*`;
+> *𝗗𝗘𝗦𝗖𝗨𝗕𝗥𝗘 𝗟𝗔 𝗔𝗩𝗘𝗡𝗧𝗨𝗥𝗔 𝗗𝗘 𝗥𝗣𝗚 𝗖𝗢𝗡 𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧*`;
 
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/a4f19ed5.jpeg" },
+        image: { url: "https://cdn.russellxz.click/1efe44cf.jpeg" },
         caption: menuText
       },
       msg
@@ -3587,97 +3558,125 @@ case 'menu': {
     });
 
     const chatId = msg.key.remoteJid;
-    const captionText = `╔═════════════════╗
-║   🤖 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 𝐁𝐎𝐓 🤖
-║     𝘈𝘴𝘪𝘴𝘵𝘦𝘯𝘵𝘦 𝘝𝘪𝘳𝘵𝘶𝘢𝘭     
-╚════════════════╝
+    const captionText = `╭────────────────────
+│     𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧
+│    𝗔𝗦𝗜𝗦𝗧𝗘𝗡𝗧𝗘 𝗩𝗜𝗥𝗧𝗨𝗔𝗟    
+╰────────────────────
 
 ╭── 📋 MENÚ PRINCIPAL ──╮
 
 📌 Prefijo Actual: 『${global.prefix}』
 📌 Usa el prefijo antes de cada comando.
 
-╭──────────────╮  
-│ ✦ 𝗨𝗡𝗘𝗧𝗘 𝗔 𝗡𝗨𝗘𝗦𝗧𝗥𝗢 𝗦𝗜𝗦𝗧𝗘𝗠𝗔 𝗗𝗘 𝗦𝗨𝗕𝗕𝗢𝗧𝗦(𝗛𝗔𝗭𝗧𝗘 𝗕𝗢𝗧) ✦ │  
-╰──────────────╯  
-
-👾 *Hazte subbot en nuestro sistema, te voy a mostrar la lista de comandos para gestiónar/hacerte subbot: 
-
-🔹 ${global.prefix}serbot / 🔹 ${global.prefix}jadibot
-🔹 ${global.prefix}sercode / 🔹 ${global.prefix}code
-🔹 ${global.prefix}delbots / 🔹 ${global.prefix}qr
-° mas comandos en el menu de subbots...
-
 ╭── ℹ️ INFORMACIÓN ──╮
-🔹 ${global.prefix}speedtest
-🔹 ${global.prefix}ping
-🔹 ${global.prefix}creador
+│ ${global.prefix}speedtest
+│ ${global.prefix}ping
+│ ${global.prefix}creador
+╰──────────────────
 
-╭🗂️MENÚS DISPONIBLES ╮
-🔹 ${global.prefix}allmenu
-🔹 ${global.prefix}menugrupo
-🔹 ${global.prefix}menuaudio
-🔹 ${global.prefix}menurpg
-🔹 ${global.prefix}info
-🔹 ${global.prefix}menuowner
-🔹 ${global.prefix}menufree
+╭─🗂️MENÚS DISPONIBLES ─╮
+│ ${global.prefix}allmenu
+│ ${global.prefix}menugrupo
+│ ${global.prefix}menuaudio
+│ ${global.prefix}menurpg
+│ ${global.prefix}info
+│ ${global.prefix}menuowner
+│ ${global.prefix}menufree
+╰───────────────────
 
-╭ 🛍️SISTEMA DE VENTAS ╮
-🔹 ${global.prefix}setstock / stock
-🔹 ${global.prefix}setnetflix / netflix
-🔹 ${global.prefix}setpago / pago
-🔹 ${global.prefix}setcombos / combos
-🔹 ${global.prefix}setreglas / reglas
-🔹 ${global.prefix}sorteo
+╭─ 🛍️SISTEMA DE VENTAS ──╮
+│ ${global.prefix}setstock / stock
+│ ${global.prefix}setnetflix / netflix
+│ ${global.prefix}setpago / pago
+│ ${global.prefix}setcombos / combos
+│ ${global.prefix}setreglas / reglas
+│ ${global.prefix}sorteo
+╰───────────────────────
 
 ╭── 🤖 IA & CHATBOTS ──╮
-🔹 ${global.prefix}gemini / chatgpt / dalle
-🔹 ${global.prefix}visión / visión2 / simi
-🔹 ${global.prefix}chat on|off / lumi on|off / luminai
+│ ${global.prefix}gemini 
+│ ${global.prefix}visión
+│ ${global.prefix}vision2
+│ ${global.prefix}chat
+│ ${global.prefix}chatgp
+│ ${global.prefix}dalle
+│ ${global.prefix}muni
+╰────────────────────
 
 ╭── 📥 DESCARGAS ──╮
-🔹 ${global.prefix}play / playdoc / play1 / play2
-🔹 ${global.prefix}ytmp3 / ytmp3doc / ytmp4 / ytmp4doc
-🔹 ${global.prefix}spotify / mediafire / apk
-🔹 ${global.prefix}tiktok / fb / ig
+│ ${global.prefix}play 
+│ ${global.prefix}play1
+│ ${global.prefix}play2
+│ ${global.prefix}playdoc
+│ ${global.prefix}ytmp3
+│ ${global.prefix}spotify
+│ ${global.prefix}apk
+│ ${global.prefix}tiktok 
+│ ${global.prefix}ig
+│ ${global.prefix}fb
+╰─────────────────
 
 ╭── 🔍 BUSCADORES ──╮
-🔹 ${global.prefix}pixai / Yts / Tiktoksearch
-🔹 ${global.prefix}tiktokstalk
+│ ${global.prefix}pixai 
+│ ${global.prefix}yts
+│ ${global.prefix}tiktoksearch
+│ ${global.prefix}tiktokstalk
+╰──────────────────
 
 ╭── 🧰 CONVERTIDORES ──╮
-🔹 ${global.prefix}tomp3 / tovideo / toimg / tts
-🔹 ${global.prefix}gifvideo / ff / ff2
+│ ${global.prefix}tomp3 
+│ ${global.prefix}tovideo
+│ ${global.prefix}toimg
+│ ${global.prefix}tts
+│ ${global.prefix}gitvideo
+│ ${global.prefix}ff
+│ ${global.prefix}ff2
+╰────────────────────
 
 ╭── 🧩 STICKERS ──╮
-🔹 ${global.prefix}s / newpack / addsticker
-🔹 ${global.prefix}listpacks / sendpack / texto
-🔹 ${global.prefix}qc / qc2
+│ ${global.prefix}s 
+│ ${global.prefix}newpack
+│ ${global.prefix}addsticker
+│ ${global.prefix}tiktok 
+│ ${global.prefix}listpacks 
+│ ${global.prefix}sendpack
+│ ${global.prefix}texto
+│ ${global.prefix}qc
+│ ${global.prefix}qc2
+╰────────────────
 
 ╭── 🛠️ HERRAMIENTAS ──╮
-🔹 ${global.prefix}ver / tourl / whatmusic
-🔹 ${global.prefix}perfil / carga / get / xxx
-🔹 ${global.prefix}addco / delco
+│ ${global.prefix}ver
+│ ${global.prefix}tourl
+│ ${global.prefix}whatmusic
+│ ${global.prefix}carga
+│ ${global.prefix}get
+│ ${global.prefix}addco
+│ ${global.prefix}delco
 
 ╭── 🎮 MINI JUEGOS ──╮
-🔹 ${global.prefix}verdad / reto / ship / parejas
-🔹 ${global.prefix}personalidad / menurpg
+│ ${global.prefix}verdad
+│ ${global.prefix}reto
+│ ${global.prefix}ship
+│ ${global.prefix}parejas
+│ ${global.prefix}menurpg
+│ ${global.prefix}personalidad
+╰───────────────────
 
 ╭── 🔞 CONTENIDO +18 ──╮
-🔹 ${global.prefix}videoxxx / pornololi / nsfwneko
-🔹 ${global.prefix}waifu / neko / nsfwwaifu
+│ ${global.prefix}videoxxx / pornololi / nsfwneko
+│ ${global.prefix}pornololi
+│ ${global.prefix}nsfwneko
+│ ${global.prefix}neko
+│ ${global.prefix}waifu
+│ ${global.prefix}nsfwwaifu
 
-╭────────────────╮
-✨ 𝘾𝙤𝙧𝙩𝙖𝙣𝙖 2.0 está en constante mejora.  
-¡Nuevas funciones serán añadidas pronto!  
-╰────────────────╯
-
-👨‍💻 Desarrollado por *Russell XZ*`;
+> BANANONS-BOT PRESENTES`;
 
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/a4d709b4.jpeg" },
+        image: { url: "https://cdn.russellxz.click/a4f8d47f.mp4" },
         caption: captionText
       },
       msg
@@ -3701,7 +3700,7 @@ case 'menugrupo': {
     });
 
     const chatId = msg.key.remoteJid;
-    const captionText = `╭─❍ 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 𝐁𝐎𝐓 ❍─╮
+    const captionText = `╭─❍ BANANONS-BOT ❍─╮
 │ 🎭 𝙈𝙀𝙉𝙐́ 𝘿𝙀 𝙂𝙍𝙐𝙋𝙊 🎭
 ╰───────────────╯
 
@@ -3749,18 +3748,12 @@ case 'menugrupo': {
 ⤷ ${global.prefix}antis on/off  
 ⤷ ${global.prefix}antidelete on/off  
 ⤷ ${global.prefix}kick  
-⤷ ${global.prefix}add
-
-📌 𝐌Á𝐒 𝐂𝐎𝐌𝐀𝐍𝐃𝐎𝐒 𝐏𝐑Ó𝐗𝐈𝐌𝐀𝐌𝐄𝐍𝐓𝐄...
-
-╭─❍ 𝐂𝐎𝐑𝐓𝐀𝐍𝐀 𝟐.𝟎 ❍─╮  
-│ 𝙐𝙣 𝙗𝙤𝙩 𝙖𝙙𝙖𝙥𝙩𝙖𝙙𝙤 𝙥𝙖𝙧𝙖 𝙩𝙪 𝙜𝙧𝙪𝙥𝙤.
-╰──────────────────╯`;
+⤷ ${global.prefix}add`;
 
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/a69577e7.jpeg" },
+        image: { url: "https://cdn.russellxz.click/dcaf3b97.jpeg" },
         caption: captionText
       },
       msg
@@ -4558,7 +4551,7 @@ case 'todos': {
     const extraMsg = args.join(" ");
 
     let finalMsg = `╔『 🔊 INVOCACIÓN MASIVA 』╗\n`;
-    finalMsg += `╟🔹 *CORTANA 2.0 BOT PRESENTE*\n`;
+    finalMsg += `╟🔹 *BANANONS-BOT*\n`;
     finalMsg += `╟👤 *Invocado por:* @${sender}\n`;
     if (extraMsg.trim().length > 0) {
       finalMsg += `╟💬 *Mensaje:* ${extraMsg}\n`;
@@ -4806,7 +4799,7 @@ case 'cofre': {
         let rpgData = JSON.parse(fs.readFileSync(rpgFile, "utf-8"));
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio BananosBot*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
         let usuario = rpgData.usuarios[userId];
@@ -4928,7 +4921,7 @@ case 'claim': {
         let rpgData = JSON.parse(fs.readFileSync(rpgFile, "utf-8"));
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio BananonsBot*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
         let usuario = rpgData.usuarios[userId];
