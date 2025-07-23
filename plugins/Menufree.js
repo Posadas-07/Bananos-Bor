@@ -7,7 +7,7 @@ const handler = async (msg, { conn }) => {
     await conn.sendMessage(chatId, { react: { text: "🎮", key: msg.key } });
 
     // Imagen del menú
-    const imgUrl = 'https://cdn.russellxz.click/8b0e4c2c.jpeg';
+    const imgUrl = 'https://cdn.russellxz.click/11448b09.jpeg';
 
     // Texto del menú rediseñado
     const texto = `🎮 𓆩 *BANANONS BOT MENU FF* 𓆪
