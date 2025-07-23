@@ -11,33 +11,6 @@ const handler = async (msg, { conn }) => {
     const imgUrl = 'https://cdn.russellxz.click/129907be.jpeg';
 
     // fkontak con vCard de Unlimited
-    const fkontak = {
-      key: {
-        participants: "0@s.whatsapp.net",
-        remoteJid: "status@broadcast",
-        fromMe: false,
-        id: "Halo"
-      },
-      message: {
-        locationMessage: {
-          name: "𝗔𝗚𝗘𝗡𝗗𝗔 𝗦𝗘𝗠𝗔𝗡𝗔𝗟",
-          jpegThumbnail: await (await fetch('https://iili.io/FNSw2cX.th.jpg')).buffer(),
-          vcard:
-            "BEGIN:VCARD\n" +
-            "VERSION:3.0\n" +
-            "N:;Unlimited;;;\n" +
-            "FN:Unlimited\n" +
-            "ORG:Unlimited\n" +
-            "TITLE:\n" +
-            "item1.TEL;waid=19709001746:+1 (970) 900-1746\n" +
-            "item1.X-ABLabel:Unlimited\n" +
-            "X-WA-BIZ-DESCRIPTION:ofc\n" +
-            "X-WA-BIZ-NAME:Unlimited\n" +
-            "END:VCARD"
-        }
-      },
-      participant: "0@s.whatsapp.net"
-    };
 
     // Texto de presentación de la agenda semanal
     const texto = `» 📆 \`𝗔𝗚𝗘𝗡𝗗𝗔 𝗦𝗘𝗠𝗔𝗡𝗔𝗟 𝗙𝗥𝗘𝗘 𝗙𝗜𝗥𝗘\`
