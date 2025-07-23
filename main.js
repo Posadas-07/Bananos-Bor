@@ -5161,7 +5161,7 @@ case 'crime': {
         // Verificar que el usuario esté registrado
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio Bananons-bot*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
         let usuario = rpgData.usuarios[userId];
@@ -5285,7 +5285,7 @@ case 'picar': {
     let rpgData = JSON.parse(fs.readFileSync(rpgFile, "utf-8"));
     if (!rpgData.usuarios[userId]) {
       return sock.sendMessage(msg.key.remoteJid, { 
-        text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+        text: `❌ *No tienes una cuenta registrada en el gremio Bananons-Bot*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
       }, { quoted: msg });
     }
     let usuario = rpgData.usuarios[userId];
@@ -5395,7 +5395,7 @@ case 'minar': {
     let rpgData = JSON.parse(fs.readFileSync(rpgFile, "utf-8"));
     if (!rpgData.usuarios[userId]) {
       return sock.sendMessage(msg.key.remoteJid, { 
-        text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+        text: `❌ *No tienes una cuenta registrada en el gremio Bananons-Bot.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
       }, { quoted: msg });
     }
     let usuario = rpgData.usuarios[userId];
@@ -5507,7 +5507,7 @@ case 'minar2': {
         // Verificar que el usuario esté registrado
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio Bananons-Bot.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
         let usuario = rpgData.usuarios[userId];
@@ -7008,7 +7008,7 @@ case 'verper': {
         }
 
         // 📜 **Lista de personajes del usuario**  
-        let mensaje = `🎭 *Tus Personajes Comprados - Cortana 2.0* 🎭\n\n`;
+        let mensaje = `🎭 *Tus Personajes Comprados - Bananons-Bot* 🎭\n\n`;
 
         usuario.personajes.forEach((personaje, index) => { 
             mensaje += `═════════════════════\n`;  
@@ -7084,7 +7084,7 @@ case 'per': {
             await sock.sendMessage(
                 msg.key.remoteJid,
                 {
-                    text: `❌ *No tienes una cuenta en el gremio Cortana 2.0.*\n\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.`
+                    text: `❌ *No tienes una cuenta en el gremio Bananons-Bot*\n\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.`
                 },
                 { quoted: msg }
             );
@@ -7222,7 +7222,7 @@ case 'nivelper': {
 
         if (!rpgData.usuarios[msg.key.participant]) {
             await sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes cuenta en Azura Ultra.*\n📌 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes cuenta en Bananons-Bot.*\n📌 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
             return;
         }
@@ -7295,7 +7295,7 @@ case 'enemigos': {
         // ❌ Verificar si el usuario está registrado
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio Bananons-Bot.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
 
@@ -7442,7 +7442,7 @@ case 'mododiablo': {
         // ❌ Verificar si el usuario está registrado
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio Bananons-Bot*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
 
@@ -7589,7 +7589,7 @@ case 'podermaximo': {
         // ❌ Verificar si el usuario está registrado
         if (!rpgData.usuarios[userId]) {
             return sock.sendMessage(msg.key.remoteJid, { 
-                text: `❌ *No tienes una cuenta registrada en el gremio Cortana 2.0.*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
+                text: `❌ *No tienes una cuenta registrada en el gremio Bananons-Bot*\n📜 Usa \`${global.prefix}rpg <nombre> <edad>\` para registrarte.` 
             }, { quoted: msg });
         }
 
