@@ -13,8 +13,7 @@ const handler = async (msg, { conn }) => {
     // fkontak con vCard de Unlimited
 
     // Texto de presentación de la agenda semanal
-    const texto = `» 📆 \`𝗔𝗚𝗘𝗡𝗗𝗔 𝗦𝗘𝗠𝗔𝗡𝗔𝗟 𝗙𝗥𝗘𝗘 𝗙𝗜𝗥𝗘\`
-`;
+    const texto = `» 📆 \`𝗔𝗚𝗘𝗡𝗗𝗔 𝗦𝗘𝗠𝗔𝗡𝗔𝗟 𝗙𝗥𝗘𝗘 𝗙𝗜𝗥𝗘\``;
 
     await conn.sendMessage(chatId, {
       image: { url: imgUrl },
