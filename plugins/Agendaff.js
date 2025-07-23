@@ -10,15 +10,10 @@ const handler = async (msg, { conn }) => {
     // Imagen de portada para la agenda semanal
     const imgUrl = 'https://cdn.russellxz.click/129907be.jpeg';
 
-    // fkontak con vCard de Unlimited
-
-    // Texto de presentación de la agenda semanal
-    const texto = `» 📆 \`𝗔𝗚𝗘𝗡𝗗𝗔 𝗦𝗘𝗠𝗔𝗡𝗔𝗟 𝗙𝗥𝗘𝗘 𝗙𝗜𝗥𝗘\``;
-
+    // Enviar solo la imagen, sin caption ni vCard
     await conn.sendMessage(chatId, {
-      image: { url: imgUrl },
-      caption: texto
-    }, { quoted: fkontak });
+      image: { url: imgUrl }
+    }, { quoted: msg });
 
   } catch (err) {
     console.error("❌ Error en .agendaff:", err);
