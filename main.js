@@ -3676,7 +3676,8 @@ case 'menu': {
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/a4f8d47f.mp4" },
+        video: { url: "https://cdn.russellxz.click/d6fc0234.mp4" },
+        gifPlayback: true,
         caption: captionText
       },
       msg
