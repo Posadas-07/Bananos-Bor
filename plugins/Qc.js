@@ -129,7 +129,7 @@ const handler = async (msg, { conn, args }) => {
 
     const stickerBuf = Buffer.from(data.result.image, 'base64');
     const sticker = await writeExifImg(stickerBuf, {
-      packname: 'Cortana 2.0 Bot',
+      packname: 'Bananons-Bot',
       author: 'Cholito 💻'
     });
 
