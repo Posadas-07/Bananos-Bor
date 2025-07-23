@@ -3459,7 +3459,7 @@ Uso solo para personal autorizado`;
     await sock.sendMessage2(
       chatId,
       {
-        image: { url: "https://cdn.russellxz.click/7862815f.jpeg" },
+        image: { url: "https://cdn.russellxz.click/069bf7a5.jpeg" },
         caption: captionText
       },
       msg
