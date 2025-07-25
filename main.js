@@ -12511,7 +12511,7 @@ case 'saldo': {
 
 // Enviar mensaje con imagen estática 🖼️
 await sock.sendMessage(msg.key.remoteJid, { 
-    image: { url: "https://cdn.russellxz.click/c97c119a.jpeg" },
+    image: { url: "https://cdn.russellxz.click/a0f75579.jpeg" },
     caption: mensaje,
     mentions: [userId] // Menciona al usuario
 }, { quoted: msg });
