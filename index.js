@@ -455,15 +455,6 @@ if (update.action === "add" && welcomeActivo) {
       mentions: [participant]
     });
 
-    const audioUrl = 'https://cdn.russellxz.click/bfbf2d04.mp3';
-    await sock.sendMessage(update.id, {
-      audio: { url: audioUrl },
-      mimetype: 'audio/mp4',
-      ptt: true
-    });
-  }
-}
-
 // DESPEDIDA
 if (update.action === "remove" && despedidasActivo) {
   for (const participant of update.participants) {
