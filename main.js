@@ -11087,7 +11087,7 @@ case 'topuser': {
 
         // Enviar el mensaje con imagen 📩
         await sock.sendMessage(msg.key.remoteJid, { 
-            image: { url: "https://cdn.russellxz.click/f55eb012.jpeg" },
+            image: { url: "https://cdn.russellxz.click/bffaee5f.jpeg" },
             caption: ranking,
             mentions: mentions // Mencionar a todos los jugadores
         }, { quoted: msg });
