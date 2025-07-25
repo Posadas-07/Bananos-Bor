@@ -11983,7 +11983,7 @@ case 'vermascotas': {
         // 📜 **Explicación Final**  
         mensaje += `📜 **Estos son los comandos para subir de nivel a tu mascota:**\n`;  
         mensaje += `   🛠️ *${global.prefix}daragua*, *${global.prefix}darcomida*, *${global.prefix}darcariño*, *${global.prefix}pasear*, *${global.prefix}cazar*, *${global.prefix}entrenar*, *${global.prefix}presumir*, *${global.prefix}supermascota*\n\n`;  
-        mensaje += `🚀 **¡Sigue entrenando a tus mascotas en el Gremio Azura Ultra!** 🏆`;  
+        mensaje += `🚀 **¡Sigue entrenando a tus mascotas en el Gremio BANANONS-BOT!** 🏆`;  
 
 // 🖼️ Enviar mensaje con imagen en lugar de GIF
 await sock.sendMessage(msg.key.remoteJid, {  
