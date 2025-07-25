@@ -10194,7 +10194,7 @@ case 'nivel': {
         const axios = require("axios");
         const rpgFile = "./rpg.json";
         const userId = msg.key.participant || msg.key.remoteJid;
-        const defaultImageUrl = "https://cdn.russellxz.click/1ead1eb3.jpeg"; // Imagen por defecto
+        const defaultImageUrl = "https://cdn.russellxz.click/c01cd93a.jpeg"; // Imagen por defecto
 
         // 📜 Reacción antes de procesar
         await sock.sendMessage(msg.key.remoteJid, { 
@@ -11987,7 +11987,7 @@ case 'vermascotas': {
 
 // 🖼️ Enviar mensaje con imagen en lugar de GIF
 await sock.sendMessage(msg.key.remoteJid, {  
-    image: { url: "https://cdn.russellxz.click/6798e311.jpeg" },  
+    image: { url: "https://cdn.russellxz.click/3fab9725.jpeg" },  
     caption: mensaje  
 }, { quoted: msg });
 
