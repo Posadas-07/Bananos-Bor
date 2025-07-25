@@ -48,10 +48,8 @@ module.exports = async (msg, { conn, text }) => {
   const { url: videoUrl, title, timestamp: duration, views, author } = video;
   const viewsFmt = views.toLocaleString();
 
-  const caption = `
-╭╼⃝🌟 𝓒𝓞𝓡𝓣𝓐𝓝𝓐 2.0 𝓑𝓞𝓣 🌟╾⃝╮
+  const caption = `BANANONS-BOT MÚSIC 
 
-🎼 𝓓𝓮𝓽𝓪𝓵𝓵𝓮𝓼 𝓭𝓮𝓵 𝓥𝓲𝓭𝓮𝓸:
 ╭───────────────╮
 ├ 🎶 𝓣í𝓽𝓾𝓵𝓸: ${title}
 ├ ⏱️ 𝓓𝓾𝓻𝓪𝓬𝓲ó𝓷: ${duration}
@@ -66,12 +64,7 @@ module.exports = async (msg, { conn, text }) => {
 ┣ 📄 Audio Doc     (4 / audiodoc)
 ┗ 📁 Video Doc     (3 / videodoc)
 
-📦 Si usas termux o no estás en Sky Ultra Plus:
-┣ 🎵 ${pref}play5 ${text}
-┣ 🎥 ${pref}play6 ${text}
-┗ ⚠️ ${pref}ff
-═════════════════════
-🤖 𝓒𝓸𝓻𝓽𝓪𝓷𝓪 2.0 – 𝓣𝓾 𝓑𝓸𝓽 𝓘𝓷𝓽𝓮𝓵𝓲𝓰𝓮𝓷𝓽𝓮 🎧
+> BANANONS-BOT MÚSIC 🎵 
 ═════════════════════`.trim();
 
   // envía preview
