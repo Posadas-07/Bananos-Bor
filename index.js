@@ -454,6 +454,13 @@ if (update.action === "add" && welcomeActivo) {
       caption: textoFinal,
       mentions: [participant]
     });
+
+    const audioUrl = 'https://cdn.russellxz.click/6fcd6ba0.mp3';
+    await sock.sendMessage(update.id, {
+      audio: { url: audioUrl },
+      mimetype: 'audio/mp4',
+      ptt: true
+    });
   }
 }
 
@@ -495,10 +502,19 @@ if (update.action === "remove" && despedidasActivo) {
       byeText = `╔═ 𝗦𝗘 𝗙𝗨𝗘 👋🏻═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n👋 *Ya era hora de irte*`;
     }
 
+    // Enviar imagen con caption
     await sock.sendMessage(update.id, {
       image: { url: profilePicUrl },
       caption: byeText,
       mentions: [participant]
+    });
+
+    // Enviar nota de voz (audio tipo PTT)
+    const audioUrl = 'https://cdn.russellxz.click/60f697f4.mp3'; // <- cámbialo si tienes otro audio
+    await sock.sendMessage(update.id, {
+      audio: { url: audioUrl },
+      mimetype: 'audio/mp4',
+      ptt: true
     });
   }
 }
