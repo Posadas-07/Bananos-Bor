@@ -4393,7 +4393,7 @@ case 'parejas': {
 
     // Descargar la imagen desde la URL usando axios
     const axios = require("axios");
-    const imageUrl = "https://cdn.russellxz.click/84503c89.jpeg";
+    const imageUrl = "https://cdn.russellxz.click/f1eb2650.jpeg";
     let imageBuffer;
     try {
       const response = await axios.get(imageUrl, { responseType: "arraybuffer" });
@@ -12737,7 +12737,7 @@ case 'tiendaper': {
 
         // Enviar mensaje con imagen estática 🖼️
 await sock.sendMessage(msg.key.remoteJid, { 
-    image: { url: "https://cdn.russellxz.click/1e23db7d.jpeg" }, // Ahora como imagen
+    image: { url: "https://chat.whatsapp.com/FNNWgqRktmmDGuqeitMQRr?mode=r_c" }, // Ahora como imagen
     caption: mensaje
 }, { quoted: msg });
 
