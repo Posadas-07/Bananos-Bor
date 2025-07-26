@@ -5743,7 +5743,7 @@ case 'topper': {
     
     // Enviar el mensaje con la imagen de fondo y mencionar a todos los usuarios incluidos en el ranking
     await sock.sendMessage(msg.key.remoteJid, { 
-      image: { url: "https://cdn.russellxz.click/83afae06.jpeg" },
+      image: { url: "https://cdn.russellxz.click/485a53d9.jpeg" },
       caption: mensajeRanking,
       mentions: ranking.map(u => u.id)
     }, { quoted: msg });
