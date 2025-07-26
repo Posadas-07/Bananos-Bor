@@ -12737,7 +12737,7 @@ case 'tiendaper': {
 
         // Enviar mensaje con imagen estática 🖼️
 await sock.sendMessage(msg.key.remoteJid, { 
-    image: { url: "https://chat.whatsapp.com/FNNWgqRktmmDGuqeitMQRr?mode=r_c" }, // Ahora como imagen
+    image: { url: "https://cdn.russellxz.click/2e01f186.jpeg" }, // Ahora como imagen
     caption: mensaje
 }, { quoted: msg });
 
