@@ -13535,7 +13535,7 @@ case 'info':
 
     await sock.sendMessage2(msg.key.remoteJid,
   {
-    image: { url: "https://cdn.russellxz.click/8d278a49.jpeg" }, 
+    image: { url: "https://cdn.russellxz.click/f0fd94b4.jpeg" }, 
     caption: infoMessage 
   },
   msg 
