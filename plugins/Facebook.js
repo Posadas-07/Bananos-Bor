@@ -67,5 +67,5 @@ const handler = async (msg, { conn, args }) => {
   }
 };
 
-handler.command = ["facebook", "fb"];
+handler.command = ["facebook", "fb2"];
 module.exports = handler;
