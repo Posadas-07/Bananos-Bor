@@ -1,9 +1,8 @@
-const { igdl } = require('ruhend-scraper');
+const fetch = require("node-fetch");
 
 const handler = async (msg, { conn, args }) => {
   const chatId = msg.key.remoteJid;
   const senderId = msg.key.participant || msg.key.remoteJid;
-  const senderClean = senderId.replace(/[^0-9]/g, "");
   const isGroup = chatId.endsWith("@g.us");
 
   if (!isGroup) {
@@ -25,37 +24,28 @@ const handler = async (msg, { conn, args }) => {
       react: { text: "⏳", key: msg.key }
     });
 
-    const res = await igdl(args[0]);
+    let api = `https://api.neoxr.eu/api/facebook?url=${encodeURIComponent(args[0])}&apikey=rusellxyz`;
+    let res = await fetch(api);
+    let json = await res.json();
 
-    if (!res || !res.data || res.data.length === 0) {
+    if (!json.status || !json.data?.url) {
       await conn.sendMessage(chatId, {
-        text: "⚠️ No se encontraron resultados para el enlace proporcionado."
+        text: "⚠️ No se pudo obtener el video. Verifica que el enlace sea público."
       }, { quoted: msg });
       return;
     }
 
-    const data = res.data.find(i => i.resolution === "720p (HD)") || res.data.find(i => i.resolution === "360p (SD)");
-
-    if (!data || !data.url) {
-      await conn.sendMessage(chatId, {
-        text: "📉 No se encontró una resolución compatible."
-      }, { quoted: msg });
-      return;
-    }
-
-    const videoUrl = data.url;
-
-    const infoMsg = `
+    let infoMsg = `
 ┏━━━━━━━━━━━━━━━━━⬣
 ┃  📥  DESCARGADO DE FACEBOOK
 ┣━━━━━━━━━━━━━━━━━⬣
-┃ 🎞️ Resolución: ${data.resolution}
+┃ 🎞️ Calidad: ${json.data.quality || "Desconocida"}
 ┃ 🔗 Enlace: ${args[0]}
 ┗━━━━━━━━━━━━━━━━━⬣
 `.trim();
 
     await conn.sendMessage(chatId, {
-      video: { url: videoUrl },
+      video: { url: json.data.url },
       caption: infoMsg,
       fileName: "facebook.mp4",
       mimetype: "video/mp4"
@@ -77,5 +67,5 @@ const handler = async (msg, { conn, args }) => {
   }
 };
 
-handler.command = ["facebook", "fb2"];
+handler.command = ["facebook", "fb"];
 module.exports = handler;
