@@ -8,7 +8,7 @@ const handler = async (msg, { conn }) => {
     await conn.sendMessage(chatId, { react: { text: "📅", key: msg.key } });
 
     // Imagen de portada para la agenda semanal
-    const imgUrl = 'https://cdn.russellxz.click/129907be.jpeg';
+    const imgUrl = 'https://cdn.russellxz.click/060c7aa1.jpeg';
 
     // Enviar solo la imagen, sin caption ni vCard
     await conn.sendMessage(chatId, {
