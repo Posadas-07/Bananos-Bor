@@ -206,7 +206,7 @@ async function downloadVideo(conn, job, asDocument, quoted) {
     [asDocument ? "document" : "video"]: fs.readFileSync(file),
     mimetype: "video/mp4",
     fileName: `${title}.mp4`,
-    caption: asDocument ? undefined : `🎬 Aquí tiene su video.\n© CORTANA 2.0 BOT`
+    caption: asDocument ? undefined : `🎬 Aquí tiene su video.\n© BANANONS BOT`
   }, { quoted });
   fs.unlinkSync(file);
 }
