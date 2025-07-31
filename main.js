@@ -10483,7 +10483,7 @@ case 'verdad': {
         const verdad = pickRandom(global.verdad); // Selecciona una verdad aleatoria
 
         await sock.sendMessage(msg.key.remoteJid, {
-            image: { url: 'https://cdn.russellxz.click/cb9701a5.jpeg' },
+            image: { url: 'https://cdn.russellxz.click/3a3b42f7.jpeg' },
             caption: `𝘏𝘢𝘴 𝘦𝘴𝘤𝘰𝘨𝘪𝘥𝘰 *𝘝𝘌𝘙𝘋𝘈𝘋*\n\n╱╲❀╱╲╱╲❀╱╲╱╲❀╱╲\n◆ ${verdad}\n╲╱❀╲╱╲╱❀╲╱╲╱❀╲╱\n\n© Bananons-Bot`
         }, { quoted: msg });
 
@@ -10515,7 +10515,7 @@ case 'reto': {
         });
 
         await sock.sendMessage(msg.key.remoteJid, {
-            image: { url: 'https://cdn.russellxz.click/1e58dd69.jpeg' },
+            image: { url: 'https://cdn.russellxz.click/62a733d4.jpeg' },
             caption: `𝘏𝘢𝘴 𝘦𝘴𝘤𝘰𝘨𝘪𝘥𝘰 *𝘙𝘌𝘛𝘖*\n\n╱╲❀╱╲╱╲❀╱╲╱╲❀╱╲\n◆ ${reto}\n╲╱❀╲╱╲╱❀╲╱╲╱❀╲╱\n\n© Bananons-Bot`
         }, { quoted: msg });
 
