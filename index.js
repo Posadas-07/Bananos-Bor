@@ -458,8 +458,8 @@ if (update.action === "add" && welcomeActivo) {
     const audioUrl = 'https://cdn.russellxz.click/6fcd6ba0.mp3';
     await sock.sendMessage(update.id, {
       audio: { url: audioUrl },
-      mimetype: 'audio/mp4',
-      ptt: true
+      mimetype: 'audio/mpeg',
+      fileName: 'Bienvenido.mp3'
     });
   }
 }
@@ -509,12 +509,12 @@ if (update.action === "remove" && despedidasActivo) {
       mentions: [participant]
     });
 
-    // Enviar nota de voz (audio tipo PTT)
-    const audioUrl = 'https://cdn.russellxz.click/60f697f4.mp3'; // <- cámbialo si tienes otro audio
+    // Enviar audio tipo música (no PTT)
+    const audioUrl = 'https://cdn.russellxz.click/60f697f4.mp3';
     await sock.sendMessage(update.id, {
       audio: { url: audioUrl },
-      mimetype: 'audio/mp4',
-      ptt: true
+      mimetype: 'audio/mpeg',
+      fileName: 'Adiós.mp3'
     });
   }
 }
