@@ -412,6 +412,27 @@ if (fs.existsSync(welcomePath)) {
 
 // BIENVENIDA: solo cuando alguien entra
 if (update.action === "add" && welcomeActivo) {
+  const frasesBienvenida = [
+    "Por fin llegas, ¡ya hacías falta para armar el desmadre 🤪",
+    "Un nuevo miembro, por fin ponte cómodo y coloca ese culo.",
+    "Acabas de ingresar ponte cómodo & vergas si no te voy a sacar",
+    "¿Vas a interactuar o solo viniste a espiar como tu ex?",
+    "Ponte pilas o te sacó",
+    "¡Bienvenido al manicomio! Aquí todos estamos locos.",
+    "¡Al fin llegas!",
+    "Nos alegramos de tu llegada. ¡Bienvenido!",
+    "Estamos felices de tenerte con nosotros, así que ponte pilas o te vas alv",
+    "No sé cuánto tiempo estarás aquí pero, cuando te vayas estaré feliz",
+    "Un nuevo amigo siempre es bienvenido, ni se quién seas pero bueno.",
+    "Hasta que llegaste ponte a hacer algo 👋🏻",
+    "Si acabas de llegar bienvenido, si te vas no vuelvas. 🤪",
+    "Solo hay una persona en el mundo capaz de decirte bienvenido y esa no soy yo...",
+    "No tengas miedo de atreverte a conocernos, somos cosas bárbara.",
+    "Bienvenido, mi momento de putearte ha llegado muajaja 😈",
+    "Dale la bienvenida, espero seas mejor que tu ex...",
+    "Ni Dios te va a salvar de este lugar... 😈"
+  ];
+
   for (const participant of update.participants) {
     const mention = `@${participant.split("@")[0]}`;
     const customMessage = customWelcomes[update.id];
@@ -438,15 +459,8 @@ if (update.action === "add" && welcomeActivo) {
         textoFinal = `╔═ 𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢/𝗔═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n${customMessage}`;
       }
     } else {
-      let groupDesc = "";
-      try {
-        const metadata = await sock.groupMetadata(update.id);
-        groupDesc = metadata.desc ? `\n\n📜 *Descripción del grupo:*\n${metadata.desc}` : "\n\n📜 *Este grupo no tiene descripción.*";
-      } catch (err) {
-        groupDesc = "\n\n📜 *No se pudo obtener la descripción del grupo.*";
-      }
-
-      textoFinal = `╔═ 𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢/𝗔═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝` + groupDesc;
+      const fraseAleatoria = frasesBienvenida[Math.floor(Math.random() * frasesBienvenida.length)];
+      textoFinal = `╔═ 𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢/𝗔═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n${fraseAleatoria}`;
     }
 
     await sock.sendMessage(update.id, {
