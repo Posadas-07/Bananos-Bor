@@ -415,7 +415,7 @@ if (update.action === "add" && welcomeActivo) {
   for (const participant of update.participants) {
     const mention = `@${participant.split("@")[0]}`;
     const customMessage = customWelcomes[update.id];
-    let profilePicUrl = "https://cdn.russellxz.click/d9d547b6.jpeg";
+    let profilePicUrl = "https://cdn.russellxz.click/20fd2c54.jpeg";
 
     try {
       profilePicUrl = await sock.profilePictureUrl(participant, "image");
@@ -477,7 +477,7 @@ if (update.action === "remove" && despedidasActivo) {
       customBye = data[update.id];
     } catch (e) {}
 
-    let profilePicUrl = "https://cdn.russellxz.click/d9d547b6.jpeg";
+    let profilePicUrl = "https://cdn.russellxz.click/22289f15.jpeg";
     try {
       profilePicUrl = await sock.profilePictureUrl(participant, "image");
     } catch (err) {}
