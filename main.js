@@ -12669,7 +12669,7 @@ case 'tiendamascotas': {
 
         // Enviar mensaje con imagen estática 🖼️
 await sock.sendMessage(msg.key.remoteJid, { 
-    image: { url: "https://cdn.russellxz.click/15165d4f.jpeg" }, // Convertido a imagen
+    image: { url: "https://cdn.russellxz.click/f2cf5665.jpeg" }, // Convertido a imagen
     caption: mensaje
 }, { quoted: msg });
 
