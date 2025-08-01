@@ -480,6 +480,27 @@ if (update.action === "add" && welcomeActivo) {
 
 // DESPEDIDA
 if (update.action === "remove" && despedidasActivo) {
+  const frasesDespedida = [
+    "*ǫᴜᴇ ᴛʀɪsᴛᴇ ᴇs ᴠᴇʀʟᴏ ɪʀ, ᴊᴀᴊᴀᴊᴀ ᴍᴇɴᴛɪʀɪ ᴏᴊᴀʟᴀ́ ɴᴜɴᴄᴀ ᴠᴜᴇʟᴠᴀs 🤣*",
+    "*ʏᴀ ᴇʀᴀ ʜᴏʀᴀ ǫᴜᴇ ᴛᴇ ꜰᴜᴇʀᴀs, ʏᴀ ᴘᴀʀᴇᴄɪ́ᴀs ᴍᴜᴇʙʟᴇ ᴅᴇ ᴍɪ ᴄᴀsᴀ 🫠*",
+    "*ɴᴏ 😞 ᴛᴇ ᴇxᴛʀᴀɴ̃ᴀʀᴇᴍᴏs ᴇɴ ᴇʟ ɢʀᴜᴘᴏ ᴊᴀᴊᴀᴊ (ɴᴇᴇᴇ! ʟᴀ ɴᴇᴛᴀ, ɴᴏ. ǫᴜᴇ ʙᴜᴇɴᴏ ǫᴜᴇ ᴛᴇ ꜰᴜɪsᴛᴇ.*",
+    "*😞 sɪɴ ᴛɪ, ɴᴏ sᴇʀᴀ́ ʟᴏ ᴍɪsᴍᴏ. ᴊᴀᴊᴀ ɴᴀ ᴍᴇɴᴛɪʀᴀ, ɴɪ sᴀʙɪ́ᴀ ǫᴜɪᴇ́ɴ ᴇʀᴀs ¡ᴀᴅɪᴏ́s!*",
+    "*ᴏ́ʀᴀʟᴇ ᴀʟᴠ, ᴀ ᴄʜɪɴɢ4ʀ sᴜ ᴍᴀᴅʀᴇ, sᴏʟᴏ ᴅᴇᴊᴀs ᴏʟɪᴇɴᴅᴏ ᴀ ᴍʀᴅ 💩*",
+    "*ᴘᴏʀ ᴘᴇɴᴅᴇᴊᴏ ᴛᴇ sᴀᴄᴀʀᴏɴ ᴊᴀᴊᴀᴊᴀᴊ 😂 ʙʏᴇ!*",
+    "*ɴɪ ᴀᴘᴏʀᴛᴀʙᴀs ɴᴀᴅᴀ, ᴀ ᴄʜɪɴɢᴀʀ ᴀ sᴜ ᴍᴀᴅʀᴇ 😂 ᴀᴅɪᴏ́s!*",
+    "*ʜᴀsᴛᴀ ɴᴜɴᴄᴀ ᴘᴇᴅᴀᴢᴏ ᴅᴇ ᴄᴀʀʙᴏ́ɴ, ʜᴀsᴛᴀ ᴍɪ ᴘɪᴇᴅʀᴀ ʜᴀᴄɪᴀ ᴍᴀ́s ǫᴜᴇ ᴛᴜ́, ɴɪ ꜰᴀʟᴛᴀ ǫᴜᴇ ʜᴀʀᴀ́s.*",
+    "*ᴊᴀᴊᴀ ᴀᴅɪᴏ́s ¡ɴᴏ ᴛᴇ ᴘʀᴇᴏᴄᴜᴘᴇs, ᴇs ᴍᴀ́s ʏᴀ ᴛᴇ ᴏʟᴠɪᴅᴇ́!*",
+    "*ʜᴀsᴛᴀ ᴇʟ ɴᴘᴄ ʜᴀᴄɪᴀ ᴍᴀ́s ǫᴜᴇ ᴛᴜ́ ᴀʟᴠ 😂 ᴀᴅɪᴏ́s!*",
+    "*ᴊᴀᴊᴀᴊ ᴛᴇ ꜰᴜɪsᴛᴇ, ¿ᴄʀᴇᴇs ǫᴜᴇ ᴍᴇ ɪᴍᴘᴏʀᴛᴀ? ʙʏᴇ!*",
+    "*ᴀʟ ꜰɪɴ ᴛᴇ ꜰᴜɪsᴛᴇ, ʏᴀ ᴇsᴛᴀʙᴀs ᴅᴀɴᴅᴏ ᴄᴀ́ɴᴄᴇʀ ᴅᴇ ᴠɪsᴛᴀ ᴄᴏɴ ᴛᴜs ᴘᴇɴᴅᴇᴊᴀᴅᴀs...*",
+    "*ᴀǫᴜɪ́ sᴇ ʀᴏᴍᴘɪᴏ́ ᴜɴᴀ ᴛᴀᴢᴀ, ʏ ᴀ ʟᴀ ᴄʜɪɴɢᴀᴅᴀ sᴇ ꜰᴜᴇ 😂*",
+    "*ᴜʏ ᴀǫᴜɪ́ ᴏʟɪ́ᴀ ᴀʟɢᴏ... ᴀʜ ᴘᴇʀᴅᴏ́ɴ, ᴇʀᴀs ᴛᴜ́ 😂 ᴀᴅɪᴏ́s!*",
+    "*ᴘᴏʀ ꜰɪɴ ᴛᴇ ꜰᴜɪsᴛᴇ, ʜᴀᴄɪ́ᴀ ꜰᴀʟᴛᴀ ᴛᴜ ᴇsᴘᴀᴄɪᴏ 👋🏻*",
+    "*ᴇsᴘᴇʀᴏ ɴᴏ sᴇ ᴛᴇ ᴏʟᴠɪᴅᴇ ᴇʟ ᴄᴀᴍɪɴᴏ ᴅᴇ ʀᴇɢʀᴇsᴏ ᴅᴇ ɪʀᴛᴇ ᴀʟᴀ ᴠʀɢ 😂👋🏻 ᴀᴅɪᴏ́s!*",
+    "*ɪssʜ, ʜᴀsᴛᴀ ǫᴜᴇ ᴛᴇ ꜰᴜɪsᴛᴇ... ʏ ɴᴏ ᴠᴜᴇʟᴠᴀs 👋🏻*",
+    "*ǫᴜᴇ ʙᴜᴇɴᴏ ǫᴜᴇ ᴛᴇ ꜰᴜɪsᴛᴇ, ɴɪ ᴀ ᴛᴜ ᴇx ʟᴇ ɪᴍᴘᴏʀᴛᴏ́ 🤪*"
+  ];
+
   for (const participant of update.participants) {
     const mention = `@${participant.split("@")[0]}`;
 
@@ -510,20 +531,19 @@ if (update.action === "remove" && despedidasActivo) {
       if (/(@user)/gi.test(customBye)) {
         byeText = `╔═ 𝗛𝗔𝗦𝗧𝗔 𝗟𝗨𝗘𝗚𝗢═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${customBye.replace(/@user/gi, mention)}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝`;
       } else {
-        byeText = `╔═ 𝗛𝗔𝗦𝗧𝗔 𝗟𝗨𝗘𝗚𝗢═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n${customBye}`;
+        byeText = `╔═ 𝗛𝗔𝗦𝗧𝗔 𝗟𝗨𝗘𝗚𝗢═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n*${customBye}*`;
       }
     } else {
-      byeText = `╔═ 𝗦𝗘 𝗙𝗨𝗘 👋🏻═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n👋 *Ya era hora de irte*`;
+      const fraseAleatoria = frasesDespedida[Math.floor(Math.random() * frasesDespedida.length)];
+      byeText = `╔═ 𝗦𝗘 𝗙𝗨𝗘 👋🏻═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n${fraseAleatoria}`;
     }
 
-    // Enviar imagen con caption
     await sock.sendMessage(update.id, {
       image: { url: profilePicUrl },
       caption: byeText,
       mentions: [participant]
     });
 
-    // Enviar audio tipo música (no PTT)
     const audioUrl = 'https://cdn.russellxz.click/60f697f4.mp3';
     await sock.sendMessage(update.id, {
       audio: { url: audioUrl },
