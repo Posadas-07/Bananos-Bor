@@ -414,23 +414,23 @@ if (fs.existsSync(welcomePath)) {
 if (update.action === "add" && welcomeActivo) {
   const frasesBienvenida = [
     "*ᴘᴏʀ ғɪɴ ʟʟᴇɢᴀs, ¡ʏᴀ ʜᴀᴄɪ́ᴀs ғᴀʟᴛᴀ ᴘᴀʀᴀ ᴀʀᴍᴀʀ ᴇʟ ᴅᴇsᴍᴀᴅʀᴇ 🤪*",
-    "*ᴜɴ ɴᴜᴇᴠᴏ ᴍɪᴇᴍʙʀᴏ, ᴘᴏʀ ғɪɴ ᴘᴏɴᴛᴇ ᴄᴏ́ᴍᴏᴅᴏ ʏ ᴄᴏʟᴏᴄᴀ ᴇsᴇ ᴄᴜʟᴏ*.",
-    "*ᴀᴄᴀʙᴀs ᴅᴇ ɪɴɢʀᴇsᴀʀ ᴘᴏɴᴛᴇ ᴄᴏ́ᴍᴏᴅᴏ & ᴠᴇʀɢᴀs sɪ ɴᴏ ᴛᴇ ᴠᴏʏ ᴀ sᴀᴄᴀʀ*",
+    "*ᴜɴ ɴᴜᴇᴠᴏ ᴍɪᴇᴍʙʀᴏ, ᴘᴏʀ ғɪɴ ᴘᴏɴᴛᴇ ᴄᴏ́ᴍᴏᴅᴏ ʏ ᴄᴏʟᴏᴄᴀ ᴇsᴇ ᴄᴜʟᴏ*",
+    "*ᴀᴄᴀʙᴀs ᴅᴇ ɪɴɢʀᴇsᴀʀ ᴘᴏɴᴛᴇ ᴄᴏ́ᴍᴏᴅᴏ ʏ ᴠᴇʀɢᴀs sɪ ɴᴏ ᴛᴇ ᴠᴏʏ ᴀ sᴀᴄᴀʀ*",
     "*¿ᴠᴀs ᴀ ɪɴᴛᴇʀᴀᴄᴛᴜᴀʀ ᴏ sᴏʟᴏ ᴠɪɴɪsᴛᴇ ᴀ ᴇsᴘɪᴀʀ ᴄᴏᴍᴏ ᴛᴜ ᴇx?*",
-    "Ponte pilas o te sacó",
-    "¡Bienvenido al manicomio! Aquí todos estamos locos.",
-    "¡Al fin llegas!",
-    "Nos alegramos de tu llegada. ¡Bienvenido!",
-    "Estamos felices de tenerte con nosotros, así que ponte pilas o te vas alv",
-    "No sé cuánto tiempo estarás aquí pero, cuando te vayas estaré feliz",
-    "Un nuevo amigo siempre es bienvenido, ni se quién seas pero bueno.",
-    "Hasta que llegaste ponte a hacer algo 👋🏻",
-    "Si acabas de llegar bienvenido, si te vas no vuelvas. 🤪",
-    "Solo hay una persona en el mundo capaz de decirte bienvenido y esa no soy yo...",
-    "No tengas miedo de atreverte a conocernos, somos cosas bárbara.",
-    "Bienvenido, mi momento de putearte ha llegado muajaja 😈",
-    "Dale la bienvenida, espero seas mejor que tu ex...",
-    "Ni Dios te va a salvar de este lugar... 😈"
+    "*ᴘᴏɴᴛᴇ ᴘɪʟᴀs ᴏ ᴛᴇ sᴀᴄᴏ́*",
+    "*¡ʙɪᴇɴᴠᴇɴɪᴅᴏ ᴀʟ ᴍᴀɴɪᴄᴏᴍɪᴏ! ᴀǫᴜɪ́ ᴛᴏᴅᴏs ᴇsᴛᴀᴍᴏs ʟᴏᴄᴏs.*",
+    "*¡ᴀʟ ғɪɴ ʟʟᴇɢᴀs!*",
+    "*ɴᴏs ᴀʟᴇɢʀᴀᴍᴏs ᴅᴇ ᴛᴜ ʟʟᴇɢᴀᴅᴀ. ¡ʙɪᴇɴᴠᴇɴɪᴅᴏ!*",
+    "*ᴇsᴛᴀᴍᴏs ғᴇʟɪᴄᴇs ᴅᴇ ᴛᴇɴᴇʀᴛᴇ ᴄᴏɴ ɴᴏsᴏᴛʀᴏs, ᴀsɪ́ ǫᴜᴇ ᴘᴏɴᴛᴇ ᴘɪʟᴀs ᴏ ᴛᴇ ᴠᴀs ᴀʟᴠ*",
+    "*ɴᴏ sᴇ́ ᴄᴜᴀ́ɴᴛᴏ ᴛɪᴇᴍᴘᴏ ᴇsᴛᴀʀᴀ́s ᴀǫᴜɪ́ ᴘᴇʀᴏ, ᴄᴜᴀɴᴅᴏ ᴛᴇ ᴠᴀʏᴀs ᴇsᴛᴀʀᴇ́ ғᴇʟɪᴢ*",
+    "*ᴜɴ ɴᴜᴇᴠᴏ ᴀᴍɪɢᴏ sɪᴇᴍᴘʀᴇ ᴇs ʙɪᴇɴᴠᴇɴɪᴅᴏ, ɴɪ sᴇ ǫᴜɪᴇ́ɴ sᴇᴀs ᴘᴇʀᴏ ʙᴜᴇɴᴏ.*",
+    "*ʜᴀsᴛᴀ ǫᴜᴇ ʟʟᴇɢᴀsᴛᴇ ᴘᴏɴᴛᴇ ᴀ ʜᴀᴄᴇʀ ᴀʟɢᴏ 👋🏻*",
+    "*sɪ ᴀᴄᴀʙᴀs ᴅᴇ ʟʟᴇɢᴀʀ ʙɪᴇɴᴠᴇɴɪᴅᴏ, sɪ ᴛᴇ ᴠᴀs ɴᴏ ᴠᴜᴇʟᴠᴀs. 🤪*",
+    "*sᴏʟᴏ ʜᴀʏ ᴜɴᴀ ᴘᴇʀsᴏɴᴀ ᴇɴ ᴇʟ ᴍᴜɴᴅᴏ ᴄᴀᴘᴀᴢ ᴅᴇ ᴅᴇᴄɪʀᴛᴇ ʙɪᴇɴᴠᴇɴɪᴅᴏ ʏ ᴇsᴀ ɴᴏ sᴏʏ ʏᴏ...*",
+    "*ɴᴏ ᴛᴇɴɢᴀs ᴍɪᴇᴅᴏ ᴅᴇ ᴀᴛʀᴇᴠᴇʀᴛᴇ ᴀ ᴄᴏɴᴏᴄᴇʀɴᴏs, sᴏᴍᴏs ᴄᴏsᴀs ʙᴀ́ʀʙᴀʀᴀ.*",
+    "*ʙɪᴇɴᴠᴇɴɪᴅᴏ, ᴍɪ ᴍᴏᴍᴇɴᴛᴏ ᴅᴇ ᴘᴜᴛᴇᴀʀᴛᴇ ʜᴀ ʟʟᴇɢᴀᴅᴏ ᴍᴜᴀᴊᴀᴊᴀ 😈*",
+    "*ᴅᴀʟᴇ ʟᴀ ʙɪᴇɴᴠᴇɴɪᴅᴀ, ᴇsᴘᴇʀᴏ sᴇᴀs ᴍᴇᴊᴏʀ ǫᴜᴇ ᴛᴜ ᴇx...*",
+    "*ɴɪ ᴅɪᴏs ᴛᴇ ᴠᴀ ᴀ sᴀʟᴠᴀʀ ᴅᴇ ᴇsᴛᴇ ʟᴜɢᴀʀ... 😈*"
   ];
 
   for (const participant of update.participants) {
@@ -456,7 +456,7 @@ if (update.action === "add" && welcomeActivo) {
       if (/(@user)/gi.test(customMessage)) {
         textoFinal = `╔═ 𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢/𝗔═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${customMessage.replace(/@user/gi, mention)}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝`;
       } else {
-        textoFinal = `╔═ 𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢/𝗔═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n${customMessage}`;
+        textoFinal = `╔═ 𝗕𝗜𝗘𝗡𝗩𝗘𝗡𝗜𝗗𝗢/𝗔═╗\n╠ 🧑🏻‍💻𝗠𝗶𝗲𝗺𝗯𝗿𝗼: ${mention}\n╠ 👥𝗚𝗿𝘂𝗽𝗼: ${groupName}\n╚═════════════╝\n\n*${customMessage}*`;
       }
     } else {
       const fraseAleatoria = frasesBienvenida[Math.floor(Math.random() * frasesBienvenida.length)];
