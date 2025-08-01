@@ -413,10 +413,10 @@ if (fs.existsSync(welcomePath)) {
 // BIENVENIDA: solo cuando alguien entra
 if (update.action === "add" && welcomeActivo) {
   const frasesBienvenida = [
-    "Por fin llegas, ¡ya hacías falta para armar el desmadre 🤪",
-    "Un nuevo miembro, por fin ponte cómodo y coloca ese culo.",
-    "Acabas de ingresar ponte cómodo & vergas si no te voy a sacar",
-    "¿Vas a interactuar o solo viniste a espiar como tu ex?",
+    "*ᴘᴏʀ ғɪɴ ʟʟᴇɢᴀs, ¡ʏᴀ ʜᴀᴄɪ́ᴀs ғᴀʟᴛᴀ ᴘᴀʀᴀ ᴀʀᴍᴀʀ ᴇʟ ᴅᴇsᴍᴀᴅʀᴇ 🤪*",
+    "*ᴜɴ ɴᴜᴇᴠᴏ ᴍɪᴇᴍʙʀᴏ, ᴘᴏʀ ғɪɴ ᴘᴏɴᴛᴇ ᴄᴏ́ᴍᴏᴅᴏ ʏ ᴄᴏʟᴏᴄᴀ ᴇsᴇ ᴄᴜʟᴏ*.",
+    "*ᴀᴄᴀʙᴀs ᴅᴇ ɪɴɢʀᴇsᴀʀ ᴘᴏɴᴛᴇ ᴄᴏ́ᴍᴏᴅᴏ & ᴠᴇʀɢᴀs sɪ ɴᴏ ᴛᴇ ᴠᴏʏ ᴀ sᴀᴄᴀʀ*",
+    "*¿ᴠᴀs ᴀ ɪɴᴛᴇʀᴀᴄᴛᴜᴀʀ ᴏ sᴏʟᴏ ᴠɪɴɪsᴛᴇ ᴀ ᴇsᴘɪᴀʀ ᴄᴏᴍᴏ ᴛᴜ ᴇx?*",
     "Ponte pilas o te sacó",
     "¡Bienvenido al manicomio! Aquí todos estamos locos.",
     "¡Al fin llegas!",
