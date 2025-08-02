@@ -18,8 +18,11 @@ La *Guerra Ninja* continúa con grandes sorpresas, recompensas exclusivas y even
 
 🧢 *Miércoles:* Recarga en grupo y reclama recompensas con estilo ninja.  
 🧧 *Torre de Tokens* y *Oro y Diamante Royale* con skins brutales.  
+
 🎮 *Viernes:* ¡Llega el Pase Booyah! T32 con outfits legendarios.  
+
 🔥 *Lunes:* Prueba tu suerte en la *Ruleta Mágica* y consigue premios únicos.  
+
 🌀 *Sábado:* ¡Desbloquea el poder de la *Tienda Misteriosa* con el estilo de Minato Namikaze!
 
 ⚔️ *¡Demuestra tu poder shinobi y conquista el campo de batalla!*  
