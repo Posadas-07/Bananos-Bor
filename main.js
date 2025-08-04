@@ -3562,18 +3562,18 @@ case 'menu': {
 ║    *ᴀsɪsᴛᴇɴᴛᴇ ᴠɪʀᴛᴜᴀʟ*
 ╚═══════•●•═══════╝
 
-╔═『 𝐌𝐄𝐍𝐔́ 𝐏𝐑𝐈𝐍𝐂𝐈𝐏𝐀𝐋 』═╗
+╔═『 𝐌𝐄𝐍𝐔́ 𝐏𝐑𝐈𝐍𝐂𝐈𝐏𝐀𝐋 📊』═╗
 ║ ᴘʀᴇғɪᴊᴏ: 『${global.prefix}』
 ║ ᴜsᴀ ᴇʟ ᴘʀᴇғɪᴊᴏ ᴇɴ ᴄᴀᴅᴀ ᴄᴏᴍᴀɴᴅᴏ
 ╚═══════•●•═══════╝
 
-╔═『 𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐂𝐈𝐎𝐍 』═╗
+╔═『 𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐂𝐈𝐎𝐍 🔧』═╗
 ║ ${global.prefix}sᴘᴇᴇᴅᴛᴇsᴛ
 ║ ${global.prefix}ᴘɪɴɢ
 ║ ${global.prefix}ᴄʀᴇᴀᴅᴏʀ
 ╚═══════•●•═══════╝
 
-╔═『 𝐌𝐄𝐍𝐔́𝐒 𝐃𝐈𝐒𝐏𝐎𝐍𝐈𝐁𝐋𝐄𝐒 』═╗
+╔═『 𝐌𝐄𝐍𝐔́𝐒 𝐃𝐈𝐒𝐏𝐎𝐍𝐈𝐁𝐋𝐄𝐒 📃』═╗
 ║ ${global.prefix}ᴀʟʟᴍᴇɴᴜ
 ║ ${global.prefix}ᴍᴇɴᴜɢʀᴜᴘᴏ
 ║ ${global.prefix}ᴍᴇɴᴜᴀᴜᴅɪᴏ
@@ -3583,7 +3583,7 @@ case 'menu': {
 ║ ${global.prefix}ᴍᴇɴᴜғʀᴇᴇ
 ╚═══════•●•═══════╝
 
-╔═『 𝐏𝐀𝐑𝐀 𝐕𝐄𝐍𝐓𝐀𝐒 』═╗
+╔═『 𝐏𝐀𝐑𝐀 𝐕𝐄𝐍𝐓𝐀𝐒 💸』═╗
 ║ ${global.prefix}sᴇᴛsᴛᴏᴄᴋ / sᴛᴏᴄᴋ
 ║ ${global.prefix}sᴇᴛɴᴇᴛғʟɪx / ɴᴇᴛғʟɪx
 ║ ${global.prefix}sᴇᴛᴘᴀɢᴏ / ᴘᴀɢᴏ
@@ -3592,7 +3592,7 @@ case 'menu': {
 ║ ${global.prefix}sᴏʀᴛᴇᴏ
 ╚═══════•●•═══════╝
 
-╔═『 𝐈𝐀 & 𝐂𝐇𝐀𝐓𝐁𝐎𝐓𝐒 』═╗
+╔═『 𝐈𝐀 & 𝐂𝐇𝐀𝐓𝐁𝐎𝐓𝐒 🤖』═╗
 ║ ${global.prefix}ɢᴇᴍɪɴɪ
 ║ ${global.prefix}ᴠɪsɪᴏɴ
 ║ ${global.prefix}ᴠɪsɪᴏɴ2
@@ -3602,7 +3602,7 @@ case 'menu': {
 ║ ${global.prefix}ᴍᴜɴɪ
 ╚═══════•●•═══════╝
 
-╔═『 𝐃𝐄𝐒𝐂𝐀𝐑𝐆𝐀𝐒 』═╗
+╔═『 𝐃𝐄𝐒𝐂𝐀𝐑𝐆𝐀𝐒 📥』═╗
 ║ ${global.prefix}ᴘʟᴀʏ
 ║ ${global.prefix}ᴘʟᴀʏ1
 ║ ${global.prefix}ᴘʟᴀʏ2
@@ -3615,14 +3615,14 @@ case 'menu': {
 ║ ${global.prefix}ғʙ
 ╚═══════•●•═══════╝
 
-╔═『 𝐁𝐔𝐒𝐂𝐀𝐃𝐎𝐑𝐄𝐒 』═╗
+╔═『 𝐁𝐔𝐒𝐂𝐀𝐃𝐎𝐑𝐄𝐒 🔎』═╗
 ║ ${global.prefix}ᴘɪxᴀɪ
 ║ ${global.prefix}ʏᴛs
 ║ ${global.prefix}ᴛɪᴋᴛᴏᴋsᴇᴀʀᴄʜ
 ║ ${global.prefix}ᴛɪᴋᴛᴏᴋsᴛᴀʟᴋ
 ╚═══════•●•═══════╝
 
-╔═『 𝐂𝐎𝐌𝐁𝐄𝐑𝐓𝐈𝐃𝐎𝐑𝐄𝐒 』═╗
+╔═『 𝐂𝐎𝐌𝐁𝐄𝐑𝐓𝐈𝐃𝐎𝐑𝐄𝐒 🔄』═╗
 ║ ${global.prefix}ᴛᴏᴍᴘ3
 ║ ${global.prefix}ᴛᴏᴠɪᴅᴇᴏ
 ║ ${global.prefix}ᴛᴏɪᴍɢ
@@ -3632,7 +3632,7 @@ case 'menu': {
 ║ ${global.prefix}ғғ2
 ╚═══════•●•═══════╝
 
-╔═『 𝐒𝐓𝐈𝐂𝐊𝐄𝐑𝐒 』═╗
+╔═『 𝐒𝐓𝐈𝐂𝐊𝐄𝐑𝐒 👾』═╗
 ║ ${global.prefix}s
 ║ ${global.prefix}ɴᴇᴡᴘᴀᴄᴋ
 ║ ${global.prefix}ᴀᴅᴅsᴛɪᴄᴋᴇʀ
@@ -3644,7 +3644,7 @@ case 'menu': {
 ║ ${global.prefix}ǫᴄ2
 ╚═══════•●•═══════╝
 
-╔═『 𝐇𝐄𝐑𝐑𝐀𝐌𝐈𝐄𝐍𝐓𝐀𝐒 』═╗
+╔═『 𝐇𝐄𝐑𝐑𝐀𝐌𝐈𝐄𝐍𝐓𝐀𝐒 ⚙️』═╗
 ║ ${global.prefix}ᴠᴇʀ
 ║ ${global.prefix}ᴛᴏᴜʀʟ
 ║ ${global.prefix}ᴡʜᴀᴛᴍᴜsɪᴄ
@@ -3654,7 +3654,7 @@ case 'menu': {
 ║ ${global.prefix}ᴅᴇʟᴄᴏ
 ╚═══════•●•═══════╝
 
-╔═『 𝐌𝐈𝐍𝐈 𝐉𝐔𝐄𝐆𝐎𝐒 』═╗
+╔═『 𝐌𝐈𝐍𝐈 𝐉𝐔𝐄𝐆𝐎𝐒 😏』═╗
 ║ ${global.prefix}ᴠᴇʀᴅᴀᴅ
 ║ ${global.prefix}ʀᴇᴛᴏ
 ║ ${global.prefix}sʜɪᴘ
@@ -3664,7 +3664,9 @@ case 'menu': {
 ╚═══════•●•═══════╝
 
 ╔═『 𝐂𝐎𝐌𝐀𝐍𝐃𝐎𝐒 🔞 』═╗
-║ ${global.prefix}ᴠɪᴅᴇᴏxxx / ᴘᴏʀɴᴏʟᴏʟɪ / ɴsғᴡɴᴇᴋᴏ
+║ ${global.prefix}ᴠɪᴅᴇᴏxxx
+║ ${global.prefix}ᴘᴏʀɴᴏʟᴏʟɪ
+║ ${global.prefix}ɴsғᴡɴᴇᴋᴏ
 ║ ${global.prefix}ɴᴇᴋᴏ
 ║ ${global.prefix}ᴡᴀɪғᴜ
 ║ ${global.prefix}ɴsғᴡᴡᴀɪғᴜ
