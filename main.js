@@ -3558,120 +3558,119 @@ case 'menu': {
     });
 
     const chatId = msg.key.remoteJid;
-    const captionText = `╭────────────────────
-│     𝗕𝗔𝗡𝗔𝗡𝗢𝗡𝗦-𝗕𝗢𝗧
-│    𝗔𝗦𝗜𝗦𝗧𝗘𝗡𝗧𝗘 𝗩𝗜𝗥𝗧𝗨𝗔𝗟    
-╰────────────────────
+    const captionText = `╔═『 *ʙᴀɴᴀɴᴏɴ𝐬-ʙᴏᴛ* 』═╗
+║    *ᴀsɪsᴛᴇɴᴛᴇ ᴠɪʀᴛᴜᴀʟ*
+╚═══════•●•═══════╝
 
-╭── 📋 MENÚ PRINCIPAL ──╮
+╔═『 𝐌𝐄𝐍𝐔́ 𝐏𝐑𝐈𝐍𝐂𝐈𝐏𝐀𝐋 』═╗
+║ ᴘʀᴇғɪᴊᴏ: 『${global.prefix}』
+║ ᴜsᴀ ᴇʟ ᴘʀᴇғɪᴊᴏ ᴇɴ ᴄᴀᴅᴀ ᴄᴏᴍᴀɴᴅᴏ
+╚═══════•●•═══════╝
 
-📌 Prefijo Actual: 『${global.prefix}』
-📌 Usa el prefijo antes de cada comando.
+╔═『 𝐈𝐍𝐅𝐎𝐑𝐌𝐀𝐂𝐈𝐎𝐍 』═╗
+║ ${global.prefix}sᴘᴇᴇᴅᴛᴇsᴛ
+║ ${global.prefix}ᴘɪɴɢ
+║ ${global.prefix}ᴄʀᴇᴀᴅᴏʀ
+╚═══════•●•═══════╝
 
-╭── ℹ️ INFORMACIÓN ──╮
-│ ${global.prefix}speedtest
-│ ${global.prefix}ping
-│ ${global.prefix}creador
-╰──────────────────
+╔═『 𝐌𝐄𝐍𝐔́𝐒 𝐃𝐈𝐒𝐏𝐎𝐍𝐈𝐁𝐋𝐄𝐒 』═╗
+║ ${global.prefix}ᴀʟʟᴍᴇɴᴜ
+║ ${global.prefix}ᴍᴇɴᴜɢʀᴜᴘᴏ
+║ ${global.prefix}ᴍᴇɴᴜᴀᴜᴅɪᴏ
+║ ${global.prefix}ᴍᴇɴᴜʀᴘɢ
+║ ${global.prefix}ɪɴғᴏ
+║ ${global.prefix}ᴍᴇɴᴜᴏᴡɴᴇʀ
+║ ${global.prefix}ᴍᴇɴᴜғʀᴇᴇ
+╚═══════•●•═══════╝
 
-╭─🗂️MENÚS DISPONIBLES ─╮
-│ ${global.prefix}allmenu
-│ ${global.prefix}menugrupo
-│ ${global.prefix}menuaudio
-│ ${global.prefix}menurpg
-│ ${global.prefix}info
-│ ${global.prefix}menuowner
-│ ${global.prefix}menufree
-╰───────────────────
+╔═『 𝐏𝐀𝐑𝐀 𝐕𝐄𝐍𝐓𝐀𝐒 』═╗
+║ ${global.prefix}sᴇᴛsᴛᴏᴄᴋ / sᴛᴏᴄᴋ
+║ ${global.prefix}sᴇᴛɴᴇᴛғʟɪx / ɴᴇᴛғʟɪx
+║ ${global.prefix}sᴇᴛᴘᴀɢᴏ / ᴘᴀɢᴏ
+║ ${global.prefix}sᴇᴛᴄᴏᴍʙᴏs / ᴄᴏᴍʙᴏs
+║ ${global.prefix}sᴇᴛʀᴇɢʟᴀs / ʀᴇɢʟᴀs
+║ ${global.prefix}sᴏʀᴛᴇᴏ
+╚═══════•●•═══════╝
 
-╭─ 🛍️SISTEMA DE VENTAS ──╮
-│ ${global.prefix}setstock / stock
-│ ${global.prefix}setnetflix / netflix
-│ ${global.prefix}setpago / pago
-│ ${global.prefix}setcombos / combos
-│ ${global.prefix}setreglas / reglas
-│ ${global.prefix}sorteo
-╰───────────────────────
+╔═『 𝐈𝐀 & 𝐂𝐇𝐀𝐓𝐁𝐎𝐓𝐒 』═╗
+║ ${global.prefix}ɢᴇᴍɪɴɪ
+║ ${global.prefix}ᴠɪsɪᴏɴ
+║ ${global.prefix}ᴠɪsɪᴏɴ2
+║ ${global.prefix}ᴄʜᴀᴛ
+║ ${global.prefix}ᴄʜᴀᴛɢᴘ
+║ ${global.prefix}ᴅᴀʟʟᴇ
+║ ${global.prefix}ᴍᴜɴɪ
+╚═══════•●•═══════╝
 
-╭── 🤖 IA & CHATBOTS ──╮
-│ ${global.prefix}gemini 
-│ ${global.prefix}visión
-│ ${global.prefix}vision2
-│ ${global.prefix}chat
-│ ${global.prefix}chatgp
-│ ${global.prefix}dalle
-│ ${global.prefix}muni
-╰────────────────────
+╔═『 𝐃𝐄𝐒𝐂𝐀𝐑𝐆𝐀𝐒 』═╗
+║ ${global.prefix}ᴘʟᴀʏ
+║ ${global.prefix}ᴘʟᴀʏ1
+║ ${global.prefix}ᴘʟᴀʏ2
+║ ${global.prefix}ᴘʟᴀʏᴅᴏᴄ
+║ ${global.prefix}ʏᴛᴍᴘ3
+║ ${global.prefix}sᴘᴏᴛɪғʏ
+║ ${global.prefix}ᴀᴘᴋ
+║ ${global.prefix}ᴛɪᴋᴛᴏᴋ
+║ ${global.prefix}ɪɢ
+║ ${global.prefix}ғʙ
+╚═══════•●•═══════╝
 
-╭── 📥 DESCARGAS ──╮
-│ ${global.prefix}play 
-│ ${global.prefix}play1
-│ ${global.prefix}play2
-│ ${global.prefix}playdoc
-│ ${global.prefix}ytmp3
-│ ${global.prefix}spotify
-│ ${global.prefix}apk
-│ ${global.prefix}tiktok 
-│ ${global.prefix}ig
-│ ${global.prefix}fb
-╰─────────────────
+╔═『 𝐁𝐔𝐒𝐂𝐀𝐃𝐎𝐑𝐄𝐒 』═╗
+║ ${global.prefix}ᴘɪxᴀɪ
+║ ${global.prefix}ʏᴛs
+║ ${global.prefix}ᴛɪᴋᴛᴏᴋsᴇᴀʀᴄʜ
+║ ${global.prefix}ᴛɪᴋᴛᴏᴋsᴛᴀʟᴋ
+╚═══════•●•═══════╝
 
-╭── 🔍 BUSCADORES ──╮
-│ ${global.prefix}pixai 
-│ ${global.prefix}yts
-│ ${global.prefix}tiktoksearch
-│ ${global.prefix}tiktokstalk
-╰──────────────────
+╔═『 𝐂𝐎𝐌𝐁𝐄𝐑𝐓𝐈𝐃𝐎𝐑𝐄𝐒 』═╗
+║ ${global.prefix}ᴛᴏᴍᴘ3
+║ ${global.prefix}ᴛᴏᴠɪᴅᴇᴏ
+║ ${global.prefix}ᴛᴏɪᴍɢ
+║ ${global.prefix}ᴛᴛs
+║ ${global.prefix}ɢɪᴛᴠɪᴅᴇᴏ
+║ ${global.prefix}ғғ
+║ ${global.prefix}ғғ2
+╚═══════•●•═══════╝
 
-╭── 🧰 CONVERTIDORES ──╮
-│ ${global.prefix}tomp3 
-│ ${global.prefix}tovideo
-│ ${global.prefix}toimg
-│ ${global.prefix}tts
-│ ${global.prefix}gitvideo
-│ ${global.prefix}ff
-│ ${global.prefix}ff2
-╰────────────────────
+╔═『 𝐒𝐓𝐈𝐂𝐊𝐄𝐑𝐒 』═╗
+║ ${global.prefix}s
+║ ${global.prefix}ɴᴇᴡᴘᴀᴄᴋ
+║ ${global.prefix}ᴀᴅᴅsᴛɪᴄᴋᴇʀ
+║ ${global.prefix}ᴛɪᴋᴛᴏᴋ
+║ ${global.prefix}ʟɪsᴛᴘᴀᴄᴋs
+║ ${global.prefix}sᴇɴᴅᴘᴀᴄᴋ
+║ ${global.prefix}ᴛᴇxᴛᴏ
+║ ${global.prefix}ǫᴄ
+║ ${global.prefix}ǫᴄ2
+╚═══════•●•═══════╝
 
-╭── 🧩 STICKERS ──╮
-│ ${global.prefix}s 
-│ ${global.prefix}newpack
-│ ${global.prefix}addsticker
-│ ${global.prefix}tiktok 
-│ ${global.prefix}listpacks 
-│ ${global.prefix}sendpack
-│ ${global.prefix}texto
-│ ${global.prefix}qc
-│ ${global.prefix}qc2
-╰────────────────
+╔═『 𝐇𝐄𝐑𝐑𝐀𝐌𝐈𝐄𝐍𝐓𝐀𝐒 』═╗
+║ ${global.prefix}ᴠᴇʀ
+║ ${global.prefix}ᴛᴏᴜʀʟ
+║ ${global.prefix}ᴡʜᴀᴛᴍᴜsɪᴄ
+║ ${global.prefix}ᴄᴀʀɢᴀ
+║ ${global.prefix}ɢᴇᴛ
+║ ${global.prefix}ᴀᴅᴅᴄᴏ
+║ ${global.prefix}ᴅᴇʟᴄᴏ
+╚═══════•●•═══════╝
 
-╭── 🛠️ HERRAMIENTAS ──╮
-│ ${global.prefix}ver
-│ ${global.prefix}tourl
-│ ${global.prefix}whatmusic
-│ ${global.prefix}carga
-│ ${global.prefix}get
-│ ${global.prefix}addco
-│ ${global.prefix}delco
+╔═『 𝐌𝐈𝐍𝐈 𝐉𝐔𝐄𝐆𝐎𝐒 』═╗
+║ ${global.prefix}ᴠᴇʀᴅᴀᴅ
+║ ${global.prefix}ʀᴇᴛᴏ
+║ ${global.prefix}sʜɪᴘ
+║ ${global.prefix}ᴘᴀʀᴇᴊᴀs
+║ ${global.prefix}ᴍᴇɴᴜʀᴘɢ
+║ ${global.prefix}ᴘᴇʀsᴏɴᴀʟɪᴅᴀᴅ
+╚═══════•●•═══════╝
 
-╭── 🎮 MINI JUEGOS ──╮
-│ ${global.prefix}verdad
-│ ${global.prefix}reto
-│ ${global.prefix}ship
-│ ${global.prefix}parejas
-│ ${global.prefix}menurpg
-│ ${global.prefix}personalidad
-╰───────────────────
+╔═『 𝐂𝐎𝐌𝐀𝐍𝐃𝐎𝐒 🔞 』═╗
+║ ${global.prefix}ᴠɪᴅᴇᴏxxx / ᴘᴏʀɴᴏʟᴏʟɪ / ɴsғᴡɴᴇᴋᴏ
+║ ${global.prefix}ɴᴇᴋᴏ
+║ ${global.prefix}ᴡᴀɪғᴜ
+║ ${global.prefix}ɴsғᴡᴡᴀɪғᴜ
+╚═══════•●•═══════╝
 
-╭── 🔞 CONTENIDO +18 ──╮
-│ ${global.prefix}videoxxx / pornololi / nsfwneko
-│ ${global.prefix}pornololi
-│ ${global.prefix}nsfwneko
-│ ${global.prefix}neko
-│ ${global.prefix}waifu
-│ ${global.prefix}nsfwwaifu
-
-> BANANONS-BOT PRESENTES`;
+> ʙᴀɴᴀɴᴏɴs-ʙᴏᴛ ᴘʀᴇsᴇɴᴛᴇs`;
 
     await sock.sendMessage2(
       chatId,
