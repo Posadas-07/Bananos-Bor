@@ -2,26 +2,26 @@ const adivinanzasActivas = {}
 const timersAdivinanza = {}
 
 const listaAdivinanzas = [
-  {
-    pregunta: "🔍 *Adivinanza:* \nBlanca por dentro, verde por fuera. Si quieres que te lo diga, espera.",
-    respuesta: "pera"
-  },
-  {
-    pregunta: "🔍 *Adivinanza:* \nAgua pasa por mi casa, cate de mi corazón. ¿Qué es?",
-    respuesta: "aguacate"
-  },
-  {
-    pregunta: "🔍 *Adivinanza:* \nOro parece, plata no es. ¿Qué es?",
-    respuesta: "platano"
-  },
-  {
-    pregunta: "🔍 *Adivinanza:* \nVuelo de noche, duermo en el día, y nunca verás plumas en ala mía.",
-    respuesta: "murciélago"
-  },
-  {
-    pregunta: "🔍 *Adivinanza:* \nTiene agujas pero no pincha, da las horas pero no habla.",
-    respuesta: "reloj"
-  }
+  { pregunta: "🔍 *Adivinanza:*\nBlanca por dentro, verde por fuera. Si quieres que te lo diga, espera.", respuesta: "pera" },
+  { pregunta: "🔍 *Adivinanza:*\nAgua pasa por mi casa, cate de mi corazón. ¿Qué es?", respuesta: "aguacate" },
+  { pregunta: "🔍 *Adivinanza:*\nOro parece, plata no es. ¿Qué es?", respuesta: "platano" },
+  { pregunta: "🔍 *Adivinanza:*\nVuelo de noche, duermo en el día, y nunca verás plumas en ala mía.", respuesta: "murciélago" },
+  { pregunta: "🔍 *Adivinanza:*\nTiene agujas pero no pincha, da las horas pero no habla.", respuesta: "reloj" },
+  { pregunta: "🔍 *Adivinanza:*\nLavo la cara de mi señor, y él llora por donde voy.", respuesta: "cebolla" },
+  { pregunta: "🔍 *Adivinanza:*\nSube llena y baja vacía, si no se apura, la sopa se enfría.", respuesta: "cuchara" },
+  { pregunta: "🔍 *Adivinanza:*\nTengo hojas, pero no soy árbol; tengo lomo, pero no soy animal. ¿Qué soy?", respuesta: "libro" },
+  { pregunta: "🔍 *Adivinanza:*\nTodos me llevan encima, todos me miran por dentro, algunos me rayan. ¿Qué soy?", respuesta: "celular" },
+  { pregunta: "🔍 *Adivinanza:*\nAunque tengo muchos dientes, no puedo masticar. ¿Qué soy?", respuesta: "peine" },
+  { pregunta: "🔍 *Adivinanza:*\nNo es cama ni es león, y desaparece en cualquier rincón.", respuesta: "camaleón" },
+  { pregunta: "🔍 *Adivinanza:*\nTiene patas y no camina, tiene humo y no respira.", respuesta: "olla" },
+  { pregunta: "🔍 *Adivinanza:*\nCuanto más le quitas, más grande se vuelve. ¿Qué es?", respuesta: "agujero" },
+  { pregunta: "🔍 *Adivinanza:*\nTiene ojos y no ve, agua y no la bebe.", respuesta: "cara" },
+  { pregunta: "🔍 *Adivinanza:*\nRedondo, redondo, sin tapa ni fondo.", respuesta: "anillo" },
+  { pregunta: "🔍 *Adivinanza:*\nDos hermanos van al colegio, juntos, con un solo sombrero.", respuesta: "piernas" },
+  { pregunta: "🔍 *Adivinanza:*\nEs tuyo, pero lo usan más los demás que tú. ¿Qué es?", respuesta: "nombre" },
+  { pregunta: "🔍 *Adivinanza:*\nCae al agua y no se moja, cae al suelo y rebota.", respuesta: "sombra" },
+  { pregunta: "🔍 *Adivinanza:*\nTiene cabeza y tiene pie, pero no tiene cuerpo.", respuesta: "cama" },
+  { pregunta: "🔍 *Adivinanza:*\nSalta y salta y la colita le falta.", respuesta: "pelota" }
 ]
 
 let adivinanzaActivaGlobal = false
@@ -48,7 +48,6 @@ let handler = async (msg, { conn }) => {
     activa: true
   }
 
-  // ⏱ Temporizador: 2 minutos (120000 ms)
   timersAdivinanza[chatId] = setTimeout(async () => {
     if (adivinanzasActivas[chatId]) {
       await conn.sendMessage(chatId, {
