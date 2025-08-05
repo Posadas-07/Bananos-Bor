@@ -3654,15 +3654,6 @@ case 'menu': {
 ║ ${global.prefix}ᴅᴇʟᴄᴏ
 ╚═══════•●•═══════╝
 
-╔═『 𝐌𝐈𝐍𝐈 𝐉𝐔𝐄𝐆𝐎𝐒 😏』═╗
-║ ${global.prefix}ᴠᴇʀᴅᴀᴅ
-║ ${global.prefix}ʀᴇᴛᴏ
-║ ${global.prefix}sʜɪᴘ
-║ ${global.prefix}ᴘᴀʀᴇᴊᴀs
-║ ${global.prefix}ᴍᴇɴᴜʀᴘɢ
-║ ${global.prefix}ᴘᴇʀsᴏɴᴀʟɪᴅᴀᴅ
-╚═══════•●•═══════╝
-
 ╔═『 𝐂𝐎𝐌𝐀𝐍𝐃𝐎𝐒 🔞 』═╗
 ║ ${global.prefix}ᴠɪᴅᴇᴏxxx
 ║ ${global.prefix}ᴘᴏʀɴᴏʟᴏʟɪ
