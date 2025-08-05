@@ -1,6 +1,7 @@
+const fs = require("fs")
 let propuestasMatrimonio = {}
 
-let handler = async (msg, { conn, args, usedPrefix, command }) => {
+let handler = async (msg, { conn, args }) => {
   const chatId = msg.key.remoteJid
   const sender = msg.key.participant || msg.key.remoteJid
   const senderNum = sender.replace(/[^0-9]/g, "")
@@ -69,6 +70,14 @@ Responde con una reacción:
     const nombre2 = `@${propuesta.para.replace(/[^0-9]/g, "")}`
 
     if (emoji === "❤️") {
+      const ruta = "./matrimonios.json"
+      let matrimonios = fs.existsSync(ruta) ? JSON.parse(fs.readFileSync(ruta)) : {}
+
+      matrimonios[propuesta.de] = propuesta.para
+      matrimonios[propuesta.para] = propuesta.de
+
+      fs.writeFileSync(ruta, JSON.stringify(matrimonios, null, 2))
+
       await conn.sendMessage(propuesta.chat, {
         text: `🎉 *FELICIDADES* 🎉\n${nombre1} y ${nombre2} ahora están casados 💍❤️\n¡Vivan los novios!`,
         mentions: [propuesta.de, propuesta.para]
