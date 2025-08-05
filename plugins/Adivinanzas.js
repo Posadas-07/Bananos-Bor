@@ -1,4 +1,6 @@
 const adivinanzasActivas = {}
+const timersAdivinanza = {}
+
 const listaAdivinanzas = [
   {
     pregunta: "🔍 *Adivinanza:* \nBlanca por dentro, verde por fuera. Si quieres que te lo diga, espera.",
@@ -22,7 +24,7 @@ const listaAdivinanzas = [
   }
 ]
 
-let adivinanzaActivaGlobal = false // Para no registrar múltiples listeners
+let adivinanzaActivaGlobal = false
 
 let handler = async (msg, { conn }) => {
   const chatId = msg.key.remoteJid
@@ -35,7 +37,7 @@ let handler = async (msg, { conn }) => {
 
   if (adivinanzasActivas[chatId]) {
     return conn.sendMessage(chatId, {
-      text: '❗ Ya hay una adivinanza activa en este grupo.\nResponde con tu intento o espera a que alguien acierte.',
+      text: '❗ Ya hay una adivinanza activa en este grupo.\nResponde con tu intento o espera a que termine.',
     }, { quoted: msg })
   }
 
@@ -46,11 +48,21 @@ let handler = async (msg, { conn }) => {
     activa: true
   }
 
+  // ⏱ Temporizador: 2 minutos (120000 ms)
+  timersAdivinanza[chatId] = setTimeout(async () => {
+    if (adivinanzasActivas[chatId]) {
+      await conn.sendMessage(chatId, {
+        text: `⏳ *Se acabó el tiempo!*\nLa respuesta era: *${adivinanzasActivas[chatId].respuesta}*`,
+      })
+      delete adivinanzasActivas[chatId]
+      delete timersAdivinanza[chatId]
+    }
+  }, 120000)
+
   await conn.sendMessage(chatId, {
-    text: adivinanza.pregunta + `\n\n💭 *Responde con tu intento...*`,
+    text: adivinanza.pregunta + `\n\n⏱ *Tienes 2 minutos para responder*\n💭 Responde con tu intento...`,
   }, { quoted: msg })
 
-  // Solo registramos un listener global una vez
   if (!adivinanzaActivaGlobal) {
     adivinanzaActivaGlobal = true
 
@@ -60,21 +72,20 @@ let handler = async (msg, { conn }) => {
       const chatId = m.key.remoteJid
       const sender = m.key.participant || m.key.remoteJid
       const nombre = `@${sender.split('@')[0]}`
-
       const texto = m.message?.conversation || m.message?.extendedTextMessage?.text
-      if (!texto) return
-
-      if (!adivinanzasActivas[chatId]) return
+      if (!texto || !adivinanzasActivas[chatId]) return
 
       const respuestaCorrecta = adivinanzasActivas[chatId].respuesta.toLowerCase()
       const intento = texto.toLowerCase().trim()
 
       if (intento === respuestaCorrecta) {
+        clearTimeout(timersAdivinanza[chatId])
         await conn.sendMessage(chatId, {
           text: `🎉 ¡Correcto ${nombre}!\nLa respuesta era: *${respuestaCorrecta}* 👏`,
           mentions: [sender]
         }, { quoted: m })
         delete adivinanzasActivas[chatId]
+        delete timersAdivinanza[chatId]
       } else {
         await conn.sendMessage(chatId, {
           text: `❌ Incorrecto, ${nombre}. Intenta otra vez...`,
