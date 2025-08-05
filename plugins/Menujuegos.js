@@ -49,7 +49,7 @@ const handler = async (msg, { conn }) => {
 `.trim();
 
   await conn.sendMessage(chatId, {
-  video: { url: 'https://cdn.russellxz.click/7ca915d3.mp4' },
+  video: { url: 'https://cdn.russellxz.click/3ddde6b5.mp4' },
   gifPlayback: true,
   caption
 }, { quoted: msg });
