@@ -28,7 +28,6 @@ const handler = async (msg, { conn }) => {
 │➤ 🍄‍🟫 .ᴍᴀɴᴄᴀ
 │➤ 🇵🇪 .ᴘᴇʀᴜᴀɴᴀ
 │➤ 🇵🇪 .ᴘᴇʀᴜᴀɴᴏ
-
 │➤ 🪭 .ᴘᴇʀsᴏɴᴀʟɪᴅᴀᴅ
 │➤ 🚪 .sɪᴍᴜʟᴀʀʙɪᴇɴᴠᴇɴɪᴅᴀ 
 │➤ 🔚 .sɪᴍᴜʟᴀʀsᴀʟɪᴅᴀ
@@ -43,18 +42,17 @@ const handler = async (msg, { conn }) => {
 │➤ 🤷🏿‍♀️ .ɴᴇɢʀᴀ
 │➤ 🤷🏿‍♂️ .ɴᴇɢʀᴏ
 │➤ 🏳‍🌈 .ɢᴀʏ
-╰───────────────➤
-`.trim();
+╰───────────────➤`.trim();
 
   await conn.sendMessage(chatId, {
-  video: { url: 'https://cdn.russellxz.click/3ddde6b5.mp4' },
-  gifPlayback: true,
- https://cdn.russellxz.click/3ddde6b5.mp4https://cdn.russellxz.click/3ddde6b5.mp4 caption
-}, { quoted: msg });
+    video: { url: 'https://cdn.russellxz.click/3ddde6b5.mp4' },
+    gifPlayback: true,
+    caption: caption
+  }, { quoted: msg });
 };
 
 handler.command = ['menujuegos', 'juegos'];
-handler.help = ['menugrupo'];
+handler.help = ['menujuegos'];
 handler.tags = ['menu'];
 
 module.exports = handler;
