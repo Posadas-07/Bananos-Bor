@@ -33,6 +33,20 @@ const poemas = [
   "Cuando el alma está cansada,\ntu amor la vuelve a encender.\nEres calma inesperada,\nun eterno renacer."
 ];
 
+// Función para convertir texto a estilo sᴍᴀʟʟᴄᴀᴘ
+function toSmallCaps(text) {
+  const map = {
+    a: "ᴀ", b: "ʙ", c: "ᴄ", d: "ᴅ", e: "ᴇ", f: "ғ", g: "ɢ",
+    h: "ʜ", i: "ɪ", j: "ᴊ", k: "ᴋ", l: "ʟ", m: "ᴍ", n: "ɴ",
+    o: "ᴏ", p: "ᴘ", q: "ǫ", r: "ʀ", s: "s", t: "ᴛ", u: "ᴜ",
+    v: "ᴠ", w: "ᴡ", x: "x", y: "ʏ", z: "ᴢ",
+  };
+  return text.split("").map(c => {
+    const lower = c.toLowerCase();
+    return map[lower] ?? c;
+  }).join("");
+}
+
 const handler = async (msg, { conn, args }) => {
   const isGroup = msg.key.remoteJid.endsWith("@g.us");
   const chatId = msg.key.remoteJid;
@@ -62,23 +76,22 @@ const handler = async (msg, { conn, args }) => {
 
   if (!targetID) {
     return conn.sendMessage(chatId, {
-      text: "💡 Responde a un mensaje o menciona a alguien para dedicarle un poema 📜"
+      text: toSmallCaps("💡 Responde a un mensaje o menciona a alguien para dedicarle un poema 📜")
     }, { quoted: msg });
   }
 
   if (targetID === senderID) {
     return conn.sendMessage(chatId, {
-      text: "😅 No puedes dedicarte un poema a ti mismo..."
+      text: toSmallCaps("😅 No puedes dedicarte un poema a ti mismo...")
     }, { quoted: msg });
   }
 
   const targetNum = targetID.split("@")[0];
   const poema = poemas[Math.floor(Math.random() * poemas.length)];
-
-  const texto = `💞 *@${senderNum} le dedica este poema a @${targetNum}:*\n\n_"${poema}"_`;
+  const mensaje = `💞 *@${senderNum} le dedica este poema a @${targetNum}:*\n\n_"${poema}"_`;
 
   await conn.sendMessage(chatId, {
-    text: texto,
+    text: toSmallCaps(mensaje),
     mentions: [senderID, targetID]
   }, { quoted: msg });
 };
