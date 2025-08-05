@@ -8,7 +8,7 @@ const handler = async (msg, { conn }) => {
   });
 
   const caption = `╭━─━──────━─━╮
-╰╮ » MENU DE JUEGOS 
+╰╮ » 𝐌𝐄𝐍𝐔́ 𝐉𝐔𝐄𝐆𝐎𝐒
 ╭━─━──────━─━╯ 
 │
 │➤ 🔪 .ᴍᴀᴛᴀʀ
