@@ -9,13 +9,20 @@ let handler = async (msg, { conn, args, usedPrefix, command }) => {
     return conn.sendMessage(chatId, { text: "❌ Este comando solo puede usarse en grupos." }, { quoted: msg })
   }
 
-  const userMentioned = msg.mentionedJid?.[0]
+  // Obtener usuario mencionado correctamente
+  let userMentioned = (msg.mentionedJid && msg.mentionedJid[0]) ||
+                      (args[0] ? args[0].replace(/[@+]/g, '') + "@s.whatsapp.net" : null)
+
   if (!userMentioned) {
-    return conn.sendMessage(chatId, { text: `💍 Usa el comando así:\n*.casar @usuario*` }, { quoted: msg })
+    return conn.sendMessage(chatId, {
+      text: "💍 Usa el comando así:\n*.casar @usuario*",
+    }, { quoted: msg })
   }
 
   if (userMentioned === sender) {
-    return conn.sendMessage(chatId, { text: "❌ No puedes casarte contigo mismo 🥲" }, { quoted: msg })
+    return conn.sendMessage(chatId, {
+      text: "❌ No puedes casarte contigo mismo 🥲"
+    }, { quoted: msg })
   }
 
   const nombre1 = `@${senderNum}`
@@ -55,7 +62,7 @@ Responde con una reacción:
     let propuesta = propuestasMatrimonio[reactedMsgKey.id]
     if (!propuesta) return
 
-    // Solo debe reaccionar el destinatario
+    // Solo el destinatario puede reaccionar
     if (quienReacciono !== propuesta.para) return
 
     const nombre1 = `@${propuesta.de.replace(/[^0-9]/g, "")}`
