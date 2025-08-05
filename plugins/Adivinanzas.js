@@ -21,7 +21,18 @@ const listaAdivinanzas = [
   { pregunta: "🔍 *Adivinanza:*\nEs tuyo, pero lo usan más los demás que tú. ¿Qué es?", respuesta: "nombre" },
   { pregunta: "🔍 *Adivinanza:*\nCae al agua y no se moja, cae al suelo y rebota.", respuesta: "sombra" },
   { pregunta: "🔍 *Adivinanza:*\nTiene cabeza y tiene pie, pero no tiene cuerpo.", respuesta: "cama" },
-  { pregunta: "🔍 *Adivinanza:*\nSalta y salta y la colita le falta.", respuesta: "pelota" }
+  { pregunta: "🔍 *Adivinanza:*\nSalta y salta y la colita le falta.", respuesta: "pelota" },
+
+  // Nuevas agregadas:
+  { pregunta: "🔍 *Adivinanza:*\nAgua pasa por mi casa, cate de mi corazón. A quien no me lo adivine, se le parte el corazón.", respuesta: "aguacate" },
+  { pregunta: "🔍 *Adivinanza:*\nOro parece, plata no es. Abre la cortina y verás lo que es.", respuesta: "platano" },
+  { pregunta: "🔍 *Adivinanza:*\nTengo dientes y no como, tengo cabeza y no soy hombre.", respuesta: "ajo" },
+  { pregunta: "🔍 *Adivinanza:*\nSoy redondo como el mundo, sin mí no puede haber Dios, papas y cardenales sí, pero pontífice no.", respuesta: "o" },
+  { pregunta: "🔍 *Adivinanza:*\nTito, Tito capotito sube al cielo y echa un grito.", respuesta: "cohete" },
+  { pregunta: "🔍 *Adivinanza:*\nTe la digo y no me entiendes, te la vuelvo a repetir.", respuesta: "tela" },
+  { pregunta: "🔍 *Adivinanza:*\nTú allá, yo aquí.", respuesta: "toalla" },
+  { pregunta: "🔍 *Adivinanza:*\nUna larga y fea, que sin comer se mantiene. Todo tiene, carne no, porque su carne soy yo, de la que su cuerpo tiene.", respuesta: "sombra" },
+  { pregunta: "🔍 *Adivinanza:*\nQué cosa y cosa, que va por un valle, y van dando palmadas con las manos como la mujer que hace pan?", respuesta: "mariposa" }
 ]
 
 let adivinanzaActivaGlobal = false
