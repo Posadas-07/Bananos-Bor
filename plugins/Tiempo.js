@@ -23,13 +23,6 @@ const handler = async (msg, { conn, args, command }) => {
   const isOwner = global.owner.some(([id]) => id === senderClean);
   const isFromMe = msg.key.fromMe;
 
-  if (!isAdmin && !isOwner && !isFromMe) {
-    await conn.sendMessage(chatId, {
-      text: "🚫 Solo administradores o owners pueden usar este comando."
-    }, { quoted: msg });
-    return;
-  }
-
   // Asegura existencia del archivo
   if (!fs.existsSync(tiempoPath)) {
     fs.writeFileSync(tiempoPath, JSON.stringify({}, null, 2));
@@ -37,6 +30,14 @@ const handler = async (msg, { conn, args, command }) => {
   const tiempoData = JSON.parse(fs.readFileSync(tiempoPath, "utf-8"));
 
   if (command === "tiempo") {
+    // 🔒 SOLO OWNER puede usar este comando
+    if (!isOwner && !isFromMe) {
+      await conn.sendMessage(chatId, {
+        text: "🚫 Solo el *owner* del bot puede usar este comando."
+      }, { quoted: msg });
+      return;
+    }
+
     if (!args[0]) {
       await conn.sendMessage(chatId, {
         text: "🕒 Usa: *tiempo 30d*, *tiempo 12h* o *tiempo 10m* para establecer una fecha."
