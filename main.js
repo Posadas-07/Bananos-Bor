@@ -3421,6 +3421,7 @@ case 'menuowner': {
     const captionText = ` 𝗠𝗘𝗡𝗨 𝗢𝗪𝗡𝗘𝗥 
 Comandos para el propietario/a:
 
+• ${global.prefix}tiempo
 • ${global.prefix}bc
 • ${global.prefix}rest
 • ${global.prefix}carga
@@ -3699,6 +3700,7 @@ case 'menugrupo': {
 ╰───────────────╯
 
 🛠 𝐂𝐎𝐍𝐅𝐈𝐆𝐔𝐑𝐀𝐂𝐈Ó𝐍
+⤷ ${global.prefix}verfecha
 ⤷ ${global.prefix}setinfo  
 ⤷ ${global.prefix}infogrupo  
 ⤷ ${global.prefix}setname  
