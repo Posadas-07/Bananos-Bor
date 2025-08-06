@@ -8,7 +8,7 @@ const handler = async (msg, { conn }) => {
   try {
     // Botón arriba y mensaje debajo
     await conn.sendMessage(chatId, {
-      text: `👤 *Contacto:* ${ownerName}\n📞 *WhatsApp:* wa.me/${ownerNum}`,
+      text: ``,
       buttons: [
         { buttonId: ".renovar", buttonText: { displayText: "💼 CONTACTAR OWNER" }, type: 1 }
       ],
