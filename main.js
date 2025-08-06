@@ -3575,6 +3575,7 @@ case 'menu': {
 
 ╔═『 𝐌𝐄𝐍𝐔́𝐒 𝐃𝐈𝐒𝐏𝐎𝐍𝐈𝐁𝐋𝐄𝐒 📃』═╗
 ║ ${global.prefix}ᴀʟʟᴍᴇɴᴜ
+║ ${global.prefix}ᴍᴇɴᴜᴊᴜᴇɢᴏs
 ║ ${global.prefix}ᴍᴇɴᴜɢʀᴜᴘᴏ
 ║ ${global.prefix}ᴍᴇɴᴜᴀᴜᴅɪᴏ
 ║ ${global.prefix}ᴍᴇɴᴜʀᴘɢ
