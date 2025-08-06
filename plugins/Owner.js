@@ -2,8 +2,8 @@
 const handler = async (msg, { conn }) => {
   const chatId = msg.key.remoteJid;
 
-  const ownerNum = "5216641355386";
-  const ownerName = "Mazapana-ff";
+  const ownerNum = "5216531556052";
+  const ownerName = "Banana 🍌";
 
   try {
     // Botón arriba y mensaje debajo
