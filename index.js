@@ -423,7 +423,7 @@ if (update.action === "add" && welcomeActivo) {
     "*ɴᴏs ᴀʟᴇɢʀᴀᴍᴏs ᴅᴇ ᴛᴜ ʟʟᴇɢᴀᴅᴀ. ¡ʙɪᴇɴᴠᴇɴɪᴅᴏ!*",
     "*ᴇsᴛᴀᴍᴏs ғᴇʟɪᴄᴇs ᴅᴇ ᴛᴇɴᴇʀᴛᴇ ᴄᴏɴ ɴᴏsᴏᴛʀᴏs, ᴀsɪ́ ǫᴜᴇ ᴘᴏɴᴛᴇ ᴘɪʟᴀs ᴏ ᴛᴇ ᴠᴀs ᴀʟᴠ*",
     "*ɴᴏ sᴇ́ ᴄᴜᴀ́ɴᴛᴏ ᴛɪᴇᴍᴘᴏ ᴇsᴛᴀʀᴀ́s ᴀǫᴜɪ́ ᴘᴇʀᴏ, ᴄᴜᴀɴᴅᴏ ᴛᴇ ᴠᴀʏᴀs ᴇsᴛᴀʀᴇ́ ғᴇʟɪᴢ*",
-    "*ᴜɴ ɴᴜᴇᴠᴏ ᴀᴍɪɢᴏ sɪᴇᴍᴘʀᴇ ᴇs ʙɪᴇɴᴠᴇɴɪᴅᴏ, ɴɪ sᴇ ǫᴜɪᴇ́ɴ sᴇᴀs ᴘᴇʀᴏ ʙᴜᴇɴᴏ.*",
+    "*ᴜɴ ɴᴜᴇᴠᴏ ᴀᴍɪɢᴏ sɪᴇᴍᴘʀᴇ ᴇs ʙɪᴇɴᴠᴇɴɪᴅᴏ, ɴɪ sᴇ ǫᴜɪ́ᴇɴ sᴇᴀs ᴘᴇʀᴏ ʙᴜᴇɴᴏ.*",
     "*ʜᴀsᴛᴀ ǫᴜᴇ ʟʟᴇɢᴀsᴛᴇ ᴘᴏɴᴛᴇ ᴀ ʜᴀᴄᴇʀ ᴀʟɢᴏ 👋🏻*",
     "*sɪ ᴀᴄᴀʙᴀs ᴅᴇ ʟʟᴇɢᴀʀ ʙɪᴇɴᴠᴇɴɪᴅᴏ, sɪ ᴛᴇ ᴠᴀs ɴᴏ ᴠᴜᴇʟᴠᴀs. 🤪*",
     "*sᴏʟᴏ ʜᴀʏ ᴜɴᴀ ᴘᴇʀsᴏɴᴀ ᴇɴ ᴇʟ ᴍᴜɴᴅᴏ ᴄᴀᴘᴀᴢ ᴅᴇ ᴅᴇᴄɪʀᴛᴇ ʙɪᴇɴᴠᴇɴɪᴅᴏ ʏ ᴇsᴀ ɴᴏ sᴏʏ ʏᴏ...*",
@@ -467,13 +467,6 @@ if (update.action === "add" && welcomeActivo) {
       image: { url: profilePicUrl },
       caption: textoFinal,
       mentions: [participant]
-    });
-
-    const audioUrl = 'https://cdn.russellxz.click/6fcd6ba0.mp3';
-    await sock.sendMessage(update.id, {
-      audio: { url: audioUrl },
-      mimetype: 'audio/mpeg',
-      fileName: 'Bienvenido.mp3'
     });
   }
 }
@@ -542,13 +535,6 @@ if (update.action === "remove" && despedidasActivo) {
       image: { url: profilePicUrl },
       caption: byeText,
       mentions: [participant]
-    });
-
-    const audioUrl = 'https://cdn.russellxz.click/60f697f4.mp3';
-    await sock.sendMessage(update.id, {
-      audio: { url: audioUrl },
-      mimetype: 'audio/mpeg',
-      fileName: 'Adiós.mp3'
     });
   }
 }
