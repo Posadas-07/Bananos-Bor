@@ -3711,6 +3711,7 @@ case 'menugrupo': {
 ⤷ ${global.prefix}setfoto  
 ⤷ ${global.prefix}setreglas  
 ⤷ ${global.prefix}reglas  
+⤷ ${global.prefix}sorteo
 ⤷ ${global.prefix}welcome on/off  
 ⤷ ${global.prefix}despedidas on/off  
 ⤷ ${global.prefix}modocaliente on/off
