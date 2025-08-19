@@ -8,7 +8,7 @@ const handler = async (msg, { conn }) => {
     await conn.sendMessage(chatId, { react: { text: "📅", key: msg.key } });
 
     // Imagen de portada para la agenda semanal
-    const imgUrl = 'https://cdn.russellxz.click/42472851.jpeg';
+    const imgUrl = 'https://cdn.russellxz.click/c390ee48.jpeg';
 
     // Texto de la agenda semanal
     const texto = `🔥 *¡Prepárate para una semana épica en Free Fire!*`;
