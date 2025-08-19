@@ -11010,7 +11010,7 @@ case 'simisimi': {
         const respuestaSimi = data.result;
 
         await sock.sendMessage(msg.key.remoteJid, { 
-            text: `✨ *Simi Simi responde a @${userId.replace("@s.whatsapp.net", "")}:*\n\n${respuestaSimi}\n\n🔹 *Powered by Cortana 2.0 Bot* 🤖`,
+            text: `✨ *Simi Simi responde a @${userId.replace("@s.whatsapp.net", "")}:*\n\n${respuestaSimi}\n\n🔹 *Powered by Bananos-Bot* 🤖`,
             mentions: [userId] // Menciona al usuario en la respuesta
         }, { quoted: msg });
 
@@ -13210,7 +13210,7 @@ case "s":
         // 🌟 Formato llamativo para la metadata del sticker 🌟
         let metadata = {
             packname: `✨ Lo Mandó Hacer: ${senderName} ✨`,
-            author: `🤖 Bot Creador: Cortana 2.0\n🛠️ Desarrollado por: 𝙍𝙪𝙨𝙨𝙚𝙡𝙡 xz💻\n${fechaCreacion}`
+            author: `🤖 Bot Creador: Bananos-Bot\n🛠️ Desarrollado por: MazapanaFF\n${fechaCreacion}`
         };
 
         let stickerBuffer;
