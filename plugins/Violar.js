@@ -31,12 +31,12 @@ let handler = async (msg, { conn, args }) => {
 
     // --- Lista de videos GIF (MP4)
     const gifs = [
-        "https://cdn.russellxz.click/49d38ef3.mp4",
-        "https://cdn.russellxz.click/3940d8a0.mp4",
-        "https://cdn.russellxz.click/1be5bb06.mp4",
-        "https://cdn.russellxz.click/96bd9615.mp4",
-        "https://cdn.russellxz.click/a010acb3.mp4",
-        "https://cdn.russellxz.click/05489984.mp4"
+        "https://cdn.russellxz.click/6e292778.mp4",
+        "https://cdn.russellxz.click/621dc2c5.mp4",
+        "https://cdn.russellxz.click/fefda695.mp4",
+        "https://cdn.russellxz.click/eb73b829.mp4",
+        "https://cdn.russellxz.click/1108d12b.mp4",
+        "https://cdn.russellxz.click/93c986dd.mp4"
     ];
 
     const gif = gifs[Math.floor(Math.random() * gifs.length)];
