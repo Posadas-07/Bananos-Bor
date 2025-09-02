@@ -13809,7 +13809,7 @@ case "ver": {
         }
 
         
-        const credit  = "> 🔓 Recuperado por:\n\`Azura Ultra`";
+        const credit  = "> 🔓 Recuperado por:\n\`Bananos Bot`";
         const opts    = { mimetype: mediaMsg.mimetype };
 
         if (mediaType === "image") {
